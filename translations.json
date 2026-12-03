@@ -1,0 +1,938 @@
+{
+  "es": {
+    "privacy": {
+      "title": "Política de privacidad",
+      "eyebrow": "PRIVACIDAD",
+      "sections": [
+        {
+          "heading": "1. Naturaleza de las aplicaciones",
+          "body": "Klencod IDE es un entorno de desarrollo que permite a los usuarios crear, editar, administrar y compilar proyectos de software. Klencod Engine es un motor de compilación independiente que se utiliza para realizar operaciones de compilación local compatibles.\n\nKlencod no opera un servidor privado para procesar o almacenar de forma centralizada los datos o proyectos de los usuarios. Las aplicaciones pueden comunicarse con servicios externos cuando una función lo requiere, incluidos GitHub, el proveedor del servicio de IA seleccionado por el usuario y los repositorios de dependencias de software."
+        },
+        {
+          "heading": "2. Permisos necesarios",
+          "body": "Las aplicaciones solicitan los permisos de Android necesarios para utilizar sus funciones. Los permisos pueden variar según la versión de Android y las funciones que se utilicen.\n\nEstos pueden incluir acceso a archivos y almacenamiento, internet y estado de la red, notificaciones, servicios en primer plano, instalación de paquetes de aplicaciones y otros permisos del sistema necesarios para funciones específicas.\n\nEstos permisos se utilizan para proporcionar las funcionalidades de las aplicaciones. No se solicitan con el propósito de recopilar datos personales ni mostrar anuncios."
+        },
+        {
+          "heading": "3. Archivos y proyectos",
+          "body": "Los archivos de proyecto se procesan localmente en el dispositivo del usuario al utilizar las funciones de edición y compilación local.\n\nLas aplicaciones pueden crear archivos temporales, archivos de solicitud, registros y resultados de compilación en ubicaciones de almacenamiento utilizadas para realizar operaciones de compilación. Algunos de estos archivos pueden permanecer hasta que el usuario los elimine o un mecanismo de limpieza disponible los quite.\n\nLos usuarios son responsables de administrar sus archivos y proyectos, conservar copias de seguridad y revisar los archivos que decidan compartir o cargar en servicios externos."
+        },
+        {
+          "heading": "4. Integración con GitHub y compilaciones en la nube",
+          "body": "Klencod IDE se integra con GitHub para acceder a repositorios y ejecutar compilaciones en la nube mediante GitHub Actions.\n\nCuando se utilizan estas funciones, la autorización se realiza a través de GitHub. La aplicación puede solicitar los permisos de GitHub necesarios para acceder a repositorios y flujos de trabajo de GitHub Actions, así como para ejecutar operaciones de compilación. Los archivos del proyecto pueden cargarse en el repositorio de GitHub seleccionado por el usuario, y los registros y artefactos de compilación pueden recuperarse de GitHub.\n\nLos archivos cargados en un repositorio público pueden ser visibles para el público de acuerdo con la configuración de visibilidad del repositorio en GitHub. Los tokens de acceso de GitHub se almacenan en la aplicación mediante mecanismos de cifrado de Android, incluido Android Keystore.\n\nLos datos y archivos gestionados por GitHub están sujetos a los términos y políticas propios de GitHub."
+        },
+        {
+          "heading": "5. Servicios de inteligencia artificial",
+          "body": "La aplicación permite a los usuarios configurar una conexión con un proveedor de IA compatible con la API general que admite la aplicación. El usuario proporciona la Base URL del servicio, el modelo y la clave API.\n\nCuando se utiliza el asistente de IA, la información necesaria para atender la solicitud puede enviarse al proveedor seleccionado por el usuario. Esta información puede incluir el mensaje e instrucciones del usuario, el contexto de la conversación, información del proyecto, contenido de archivos y archivos adjuntos seleccionados por el usuario.\n\nAlgunas solicitudes pueden incluir el contenido de archivos del proyecto para proporcionar al asistente el contexto pertinente. La gestión de la información enviada se rige por la política de privacidad y los términos del proveedor de IA seleccionado por el usuario.\n\nLa clave API se almacena localmente mediante mecanismos de cifrado de Android."
+        },
+        {
+          "heading": "6. Compilaciones locales y descargas de dependencias",
+          "body": "Las compilaciones locales utilizan Klencod Engine y pueden requerir la descarga de herramientas, bibliotecas o dependencias de software desde repositorios externos, como Google Maven, Maven Central y JitPack.\n\nPor lo tanto, puede ser necesaria una conexión a internet para preparar el entorno de compilación o realizar determinadas operaciones de compilación local. Las descargas y los servicios externos están sujetos a las políticas de sus respectivos proveedores."
+        },
+        {
+          "heading": "7. Claves de firma y datos relacionados",
+          "body": "Las aplicaciones ofrecen funciones para administrar claves de firma de aplicaciones y utilizarlas durante las compilaciones.\n\nLos datos de las claves de firma se almacenan mediante mecanismos de seguridad y cifrado de Android, incluido Android Keystore. Durante una compilación local, los datos de firma cifrados pueden transferirse a Klencod Engine para completar el proceso de compilación.\n\nLos usuarios son responsables de proteger sus claves de firma y contraseñas, y de conservar copias de seguridad seguras."
+        },
+        {
+          "heading": "8. Publicidad y seguimiento",
+          "body": "Klencod IDE y Klencod Engine no incluyen publicidad. Las aplicaciones no muestran anuncios dentro de la aplicación."
+        },
+        {
+          "heading": "9. Intercambio y venta de datos",
+          "body": "Klencod no opera un servidor privado para recopilar o almacenar de forma centralizada los proyectos de los usuarios.\n\nKlencod no vende los datos personales de los usuarios. La información puede transmitirse a servicios externos cuando los usuarios decidan utilizar funciones que requieren dichos servicios, como GitHub, un proveedor de IA o repositorios de dependencias de software. Esa información se gestiona de acuerdo con las políticas de los servicios de terceros pertinentes."
+        },
+        {
+          "heading": "10. Seguridad de la información",
+          "body": "Las aplicaciones utilizan mecanismos de seguridad y cifrado de Android para proteger cierta información confidencial almacenada localmente, incluidos tokens de acceso, claves API y datos de claves de firma.\n\nNo se puede garantizar que ningún método de almacenamiento o transmisión sea completamente seguro. Los usuarios deben mantener seguros sus dispositivos y evitar compartir credenciales de acceso o contraseñas con personas que no sean de confianza."
+        },
+        {
+          "heading": "11. Responsabilidad del usuario",
+          "body": "Los usuarios son responsables de los datos, archivos y proyectos que creen, abran, modifiquen, carguen o compilen mediante las aplicaciones.\n\nLos usuarios también son responsables de revisar los permisos que concedan a servicios externos y la información que decidan enviar a dichos servicios."
+        },
+        {
+          "heading": "12. Cambios a esta política",
+          "body": "Esta Política de privacidad puede actualizarse cuando cambien las funciones de la aplicación, se incorporen nuevas funciones o sea necesario actualizarla debido a requisitos legales.\n\nLas versiones actualizadas se publicarán a través de los canales oficiales de Klencod."
+        },
+        {
+          "heading": "13. Contacto",
+          "body": "Si tienen preguntas sobre esta Política de privacidad o sobre la gestión de la información, los usuarios pueden ponerse en contacto con Klencod a través de sus canales oficiales de comunicación."
+        }
+      ],
+      "nav": {
+        "privacy": "Privacidad",
+        "terms": "Términos",
+        "home": "Inicio",
+        "ide": "IDE",
+        "engine": "Motor",
+        "releases": "Versiones",
+        "ownership": "Titularidad",
+        "downloads": "Descargas",
+        "footer": "Todos los derechos reservados.",
+        "updated": "Última actualización:",
+        "entity": "Desarrollador y parte responsable:"
+      }
+    },
+    "terms": {
+      "title": "Términos de uso",
+      "eyebrow": "Legal",
+      "sections": [
+        {
+          "heading": "1. Ámbito de las aplicaciones",
+          "body": "Klencod IDE es un entorno de desarrollo que permite a los usuarios crear, editar, gestionar y compilar proyectos de software. Klencod Engine es un motor de compilación independiente que se utiliza para realizar operaciones de compilación local compatibles.\n\nEstas herramientas se proporcionan para ayudar a los usuarios en el desarrollo de software. Su disponibilidad no significa que Klencod asuma responsabilidad alguna por los proyectos o aplicaciones creados por los usuarios."
+        },
+        {
+          "heading": "2. Uso permitido",
+          "body": "Los usuarios pueden utilizar las aplicaciones para desarrollar, editar, compilar, probar y gestionar proyectos de software, siempre que cumplan las leyes aplicables y respeten la propiedad intelectual y los derechos de terceros.\n\nLas aplicaciones no deben utilizarse para actividades ilegales, perjudiciales o fraudulentas, ni para crear, modificar o distribuir software destinado a perjudicar a otras personas o vulnerar sus derechos."
+        },
+        {
+          "heading": "3. Responsabilidad del usuario respecto de los proyectos y las aplicaciones",
+          "body": "Los usuarios son plenamente responsables de los proyectos, archivos, programas y aplicaciones que creen, abran, modifiquen, compilen, firmen o distribuyan mediante las aplicaciones.\n\nEsta responsabilidad incluye, entre otros aspectos:\n<ul><li>El contenido de los proyectos, archivos y programas.</li><li>Contar con los derechos y las licencias necesarios para utilizar código, bibliotecas y recursos.</li><li>Respetar la propiedad intelectual, las marcas y los derechos de autor.</li><li>La seguridad de las aplicaciones que creen o distribuyan.</li><li>Proteger los datos y la privacidad de los usuarios finales de sus aplicaciones.</li><li>Cumplir las leyes y normativas aplicables.</li><li>Probar las aplicaciones antes de publicarlas o distribuirlas.</li><li>Obtener los permisos y consentimientos necesarios.</li></ul>\nKlencod no es responsable del contenido creado, añadido o distribuido por los usuarios, ni del uso indebido de las herramientas o de los resultados obtenidos."
+        },
+        {
+          "heading": "4. Claves de firma y aplicaciones compiladas",
+          "body": "Las aplicaciones ofrecen funciones para compilar aplicaciones y firmarlas mediante claves de firma proporcionadas por el usuario.\n\nLos usuarios son responsables de tener derecho a utilizar sus claves de firma, proteger los archivos de claves y las contraseñas, no compartir las credenciales de firma con personas no confiables, revisar las aplicaciones compiladas antes de instalarlas o distribuirlas y mantener copias de seguridad seguras.\n\nEn la medida permitida por la ley, Klencod no es responsable de la pérdida, divulgación o uso indebido de las claves de firma, ni de los problemas que se deriven de que un usuario pierda el acceso a ellas."
+        },
+        {
+          "heading": "5. Servicios de GitHub y compilaciones en la nube",
+          "body": "Klencod IDE puede utilizar los servicios de GitHub para realizar compilaciones en la nube mediante repositorios y GitHub Actions.\n\nLos usuarios son responsables de la cuenta de GitHub que conecten, los permisos que concedan, los repositorios que seleccionen, los archivos que carguen, la configuración de visibilidad de los repositorios y el cumplimiento de los términos y políticas de GitHub.\n\nLas compilaciones en la nube pueden requerir que los archivos del proyecto se carguen en el repositorio de GitHub seleccionado. Los usuarios deben asegurarse de tener derecho a cargar y compartir esos archivos.\n\nGitHub es un servicio independiente de terceros y se aplican sus propios términos y políticas."
+        },
+        {
+          "heading": "6. Servicios de inteligencia artificial",
+          "body": "La aplicación puede permitir que los usuarios se conecten a un proveedor externo de inteligencia artificial mediante una dirección de servicio, una clave de API y un modelo seleccionados por el usuario.\n\nLos usuarios son responsables de seleccionar al proveedor y revisar sus términos y su política de privacidad. La aplicación puede enviar datos del proyecto, contenido de archivos, conversaciones o archivos adjuntos necesarios para atender una solicitud del usuario.\n\nLos usuarios no deben enviar información confidencial ni datos personales que no tengan derecho a compartir. Los resultados generados por inteligencia artificial deben revisarse y verificarse antes de usarlos."
+        },
+        {
+          "heading": "7. Bibliotecas y herramientas de terceros",
+          "body": "La compilación de proyectos puede depender de bibliotecas, herramientas o dependencias de software proporcionadas por terceros y descargadas de repositorios externos.\n\nEstos componentes están sujetos a sus propias licencias y términos. Los usuarios son responsables de garantizar que su uso y distribución cumplan dichas licencias.\n\nEl hecho de que una aplicación ponga a disposición una biblioteca o herramienta no significa que Klencod sea su titular ni que conceda una licencia adicional para usarla."
+        },
+        {
+          "heading": "8. Propiedad intelectual",
+          "body": "Los derechos de propiedad intelectual sobre las aplicaciones Klencod, la marca, los diseños y los componentes originales pertenecen a sus respectivos titulares.\n\nEstos Términos no otorgan a los usuarios la titularidad de las aplicaciones, la marca ni los componentes originales de Klencod.\n\nKlencod no reivindica la titularidad de los proyectos, el código ni los archivos creados de manera independiente por los usuarios o añadidos a sus proyectos, sin perjuicio de los derechos de terceros y las licencias aplicables a esos materiales."
+        },
+        {
+          "heading": "9. Disponibilidad y actualizaciones",
+          "body": "Las aplicaciones pueden actualizarse, y las funciones pueden modificarse, añadirse o dejar de ofrecerse.\n\nKlencod procura mejorar la estabilidad y la funcionalidad de las aplicaciones, pero no garantiza que todas las funciones operen sin errores ni interrupciones en todos los dispositivos, versiones de Android o proyectos.\n\nLos resultados pueden variar según el dispositivo, el entorno de compilación, las versiones de las herramientas y las dependencias utilizadas."
+        },
+        {
+          "heading": "10. Limitación de responsabilidad",
+          "body": "Las aplicaciones se proporcionan como herramientas de ayuda para el desarrollo de software y la compilación de proyectos.\n\nEn la medida permitida por la legislación aplicable, Klencod no es responsable de los daños que se deriven del uso indebido de las aplicaciones; de los proyectos o aplicaciones creados o distribuidos por los usuarios; de errores en el código de los usuarios o en bibliotecas de terceros; de la pérdida de archivos, datos o claves de firma; de la configuración de GitHub o de servicios externos; de los resultados o errores de los servicios de inteligencia artificial; de interrupciones o cambios de políticas que afecten a servicios externos; ni de incompatibilidades entre un entorno de compilación y el dispositivo o proyecto de un usuario.\n\nNada de lo dispuesto en estos Términos excluye ni limita la responsabilidad que no pueda excluirse o limitarse legalmente."
+        },
+        {
+          "heading": "11. Uso indebido prohibido",
+          "body": "Los usuarios no deben utilizar las aplicaciones para crear, modificar, compilar o distribuir software destinado a cometer fraude, obtener acceso no autorizado, robar datos, espiar, distribuir programas maliciosos, infringir los derechos de terceros o vulnerar las leyes aplicables.\n\nLos usuarios son los únicos responsables de cualquier uso ilegal o perjudicial que hagan de las aplicaciones."
+        },
+        {
+          "heading": "12. Privacidad",
+          "body": "El tratamiento de la información relacionada con las aplicaciones se describe en la Política de privacidad de Klencod.\n\nLos usuarios deben revisar la Política de privacidad para comprender qué información puede enviarse a servicios externos al utilizar funciones como las compilaciones en la nube y el asistente de inteligencia artificial."
+        },
+        {
+          "heading": "13. Cambios en estos Términos",
+          "body": "Estos Términos pueden actualizarse a medida que se desarrollen las aplicaciones, se introduzcan nuevas funciones o se requieran cambios para cumplir requisitos legales.\n\nLas versiones actualizadas se publicarán a través de los canales oficiales de Klencod."
+        },
+        {
+          "heading": "14. Dejar de usar las aplicaciones",
+          "body": "Los usuarios pueden dejar de utilizar las aplicaciones en cualquier momento y desinstalarlas mediante el proceso de eliminación de aplicaciones del sistema Android.\n\nLa desinstalación de las aplicaciones no necesariamente elimina los archivos, proyectos o datos guardados previamente en otras ubicaciones de almacenamiento o cargados en servicios externos. Los usuarios son responsables de gestionar esos archivos y datos."
+        },
+        {
+          "heading": "15. Legislación aplicable",
+          "body": "Estos Términos se interpretan y aplican de conformidad con las leyes aplicables, respetando las disposiciones imperativas de protección al consumidor y demás normas jurídicas imperativas aplicables al usuario."
+        },
+        {
+          "heading": "16. Contacto",
+          "body": "Si tienen preguntas sobre estos Términos de uso, los usuarios pueden ponerse en contacto con Klencod a través de sus canales oficiales de comunicación."
+        }
+      ],
+      "nav": {
+        "privacy": "Privacidad",
+        "terms": "Términos",
+        "home": "Inicio",
+        "ide": "IDE",
+        "engine": "Motor",
+        "releases": "Versiones",
+        "ownership": "Titularidad",
+        "downloads": "Descargas",
+        "footer": "Pie de página",
+        "updated": "Última actualización:",
+        "entity": "Desarrollador y parte responsable:"
+      }
+    }
+  },
+  "pt": {
+    "privacy": {
+      "title": "Política de Privacidade",
+      "eyebrow": "Privacidade",
+      "sections": [
+        {
+          "heading": "1. Natureza das aplicações",
+          "body": "Klencod IDE é um ambiente de desenvolvimento que permite aos utilizadores criar, editar, gerir e compilar projetos de software. Klencod Engine é um mecanismo de compilação separado, utilizado para realizar operações de compilação locais compatíveis.\n\nKlencod não opera um servidor privado para processar ou armazenar centralmente os dados ou projetos dos utilizadores. As aplicações podem comunicar com serviços externos quando uma funcionalidade o exigir, incluindo GitHub, o fornecedor de serviços de IA selecionado pelo utilizador e repositórios de dependências de software."
+        },
+        {
+          "heading": "2. Permissões necessárias",
+          "body": "As aplicações solicitam as permissões do Android necessárias para o funcionamento das suas funcionalidades. As permissões podem variar consoante a versão do Android e as funcionalidades utilizadas.\n\nEstas podem incluir acesso a ficheiros e ao armazenamento, à Internet e ao estado da rede, notificações, serviços em primeiro plano, instalação de pacotes de aplicações e outras permissões do sistema necessárias a funções específicas.\n\nEstas permissões são utilizadas para disponibilizar as funcionalidades das aplicações. Não são solicitadas com o objetivo de recolher dados pessoais ou apresentar anúncios."
+        },
+        {
+          "heading": "3. Ficheiros e projetos",
+          "body": "Os ficheiros dos projetos são processados localmente no dispositivo do utilizador durante a utilização das funcionalidades de edição e compilação local.\n\nAs aplicações podem criar ficheiros temporários, ficheiros solicitados, registos e resultados de compilação em locais de armazenamento utilizados para realizar operações de compilação. Alguns destes ficheiros podem permanecer até que o utilizador os elimine ou um mecanismo de limpeza disponível os remova.\n\nOs utilizadores são responsáveis por gerir os seus ficheiros e projetos, manter cópias de segurança e verificar quaisquer ficheiros que optem por partilhar ou carregar para serviços externos."
+        },
+        {
+          "heading": "4. Integração com GitHub e compilações na nuvem",
+          "body": "Klencod IDE integra-se com GitHub para aceder a repositórios e executar compilações na nuvem através de GitHub Actions.\n\nQuando estas funcionalidades são utilizadas, a autorização é feita através de GitHub. A aplicação pode solicitar as permissões de GitHub necessárias para aceder a repositórios e fluxos de trabalho de GitHub Actions e para executar operações de compilação. Os ficheiros do projeto podem ser carregados para o repositório de GitHub selecionado pelo utilizador, e os registos e artefactos de compilação podem ser obtidos de GitHub.\n\nOs ficheiros carregados para um repositório público podem ser visíveis ao público, de acordo com as definições de visibilidade do repositório em GitHub. Os tokens de acesso de GitHub são armazenados na aplicação utilizando mecanismos de encriptação do Android, incluindo Android Keystore.\n\nOs dados e ficheiros tratados por GitHub estão sujeitos aos próprios termos e políticas de GitHub."
+        },
+        {
+          "heading": "5. Serviços de inteligência artificial",
+          "body": "A aplicação permite aos utilizadores configurar uma ligação a um fornecedor de IA compatível com a API geral suportada pela aplicação. O utilizador fornece o Base URL do serviço, o modelo e a chave de API.\n\nQuando o assistente de IA é utilizado, as informações necessárias para satisfazer o pedido podem ser enviadas ao fornecedor selecionado pelo utilizador. Estas podem incluir a mensagem e as instruções do utilizador, o contexto da conversa, informações do projeto, conteúdo de ficheiros e anexos selecionados pelo utilizador.\n\nAlguns pedidos podem incluir o conteúdo de ficheiros do projeto para fornecer ao assistente contexto relevante. O tratamento das informações enviadas é regido pela política de privacidade e pelos termos do fornecedor de IA selecionado pelo utilizador.\n\nA chave de API é armazenada localmente utilizando mecanismos de encriptação do Android."
+        },
+        {
+          "heading": "6. Compilações locais e transferências de dependências",
+          "body": "As compilações locais utilizam Klencod Engine e podem exigir a transferência de ferramentas, bibliotecas ou dependências de software de repositórios externos, como Google Maven, Maven Central e JitPack.\n\nPor conseguinte, poderá ser necessária uma ligação à Internet durante a preparação do ambiente de compilação ou a realização de determinadas operações de compilação local. As transferências e os serviços externos estão sujeitos às políticas dos respetivos fornecedores."
+        },
+        {
+          "heading": "7. Chaves de assinatura e dados relacionados",
+          "body": "As aplicações disponibilizam funcionalidades para gerir chaves de assinatura de aplicações e utilizá-las durante as compilações.\n\nOs dados das chaves de assinatura são armazenados utilizando mecanismos de segurança e encriptação do Android, incluindo Android Keystore. Durante uma compilação local, os dados de assinatura encriptados podem ser transferidos para Klencod Engine para concluir o processo de compilação.\n\nOs utilizadores são responsáveis por proteger as respetivas chaves de assinatura e palavras-passe e por manter cópias de segurança seguras."
+        },
+        {
+          "heading": "8. Publicidade e rastreamento",
+          "body": "Klencod IDE e Klencod Engine não contêm publicidade. As aplicações não apresentam publicidade na aplicação."
+        },
+        {
+          "heading": "9. Partilha e venda de dados",
+          "body": "Klencod não opera um servidor privado para recolher ou armazenar centralmente os projetos dos utilizadores.\n\nKlencod não vende os dados pessoais dos utilizadores. As informações podem ser transmitidas a serviços externos quando os utilizadores optam por utilizar funcionalidades que requerem esses serviços, como GitHub, um fornecedor de IA ou repositórios de dependências de software. Essas informações são tratadas ao abrigo das políticas dos serviços de terceiros relevantes."
+        },
+        {
+          "heading": "10. Segurança das informações",
+          "body": "As aplicações utilizam mecanismos de segurança e encriptação do Android para proteger determinadas informações sensíveis armazenadas localmente, incluindo tokens de acesso, chaves de API e dados de chaves de assinatura.\n\nNenhum método de armazenamento ou transmissão pode ser garantido como totalmente seguro. Os utilizadores devem manter os seus dispositivos seguros e evitar partilhar credenciais de acesso ou palavras-passe com terceiros não confiáveis."
+        },
+        {
+          "heading": "11. Responsabilidade do utilizador",
+          "body": "Os utilizadores são responsáveis pelos dados, ficheiros e projetos que criam, abrem, modificam, carregam ou compilam utilizando as aplicações.\n\nOs utilizadores são também responsáveis por rever as permissões que concedem a serviços externos e as informações que optam por enviar para esses serviços."
+        },
+        {
+          "heading": "12. Alterações a esta política",
+          "body": "Esta Política de Privacidade poderá ser atualizada quando as funcionalidades das aplicações forem alteradas, forem introduzidas novas funcionalidades ou os requisitos legais tornarem necessária uma atualização.\n\nAs versões atualizadas serão publicadas através dos canais oficiais de Klencod."
+        },
+        {
+          "heading": "13. Contacto",
+          "body": "Para questões sobre esta Política de Privacidade ou o tratamento de informações, os utilizadores podem contactar Klencod através dos seus canais oficiais de comunicação."
+        }
+      ],
+      "nav": {
+        "privacy": "Privacidade",
+        "terms": "Termos",
+        "home": "Início",
+        "ide": "IDE",
+        "engine": "Engine",
+        "releases": "Versões",
+        "ownership": "Titularidade",
+        "downloads": "Transferências",
+        "footer": "Rodapé",
+        "updated": "Última atualização:",
+        "entity": "Desenvolvedor e parte responsável:"
+      }
+    },
+    "terms": {
+      "title": "Termos de Utilização",
+      "eyebrow": "TERMOS",
+      "sections": [
+        {
+          "heading": "1. Âmbito das aplicações",
+          "body": "Klencod IDE é um ambiente de desenvolvimento que permite aos utilizadores criar, editar, gerir e compilar projetos de software. Klencod Engine é um motor de compilação separado, utilizado para executar operações de compilação locais suportadas.\n\nEstas ferramentas são disponibilizadas para ajudar os utilizadores no desenvolvimento de software. A sua disponibilidade não significa que Klencod assuma responsabilidade pelos projetos ou aplicações criados pelos utilizadores."
+        },
+        {
+          "heading": "2. Utilização permitida",
+          "body": "Os utilizadores podem utilizar as aplicações para desenvolver, editar, compilar, testar e gerir projetos de software, desde que cumpram as leis aplicáveis e respeitem a propriedade intelectual e os direitos de terceiros.\n\nAs aplicações não podem ser utilizadas para atividades ilegais, prejudiciais ou fraudulentas, nem para criar, modificar ou distribuir software destinado a prejudicar terceiros ou a violar os seus direitos."
+        },
+        {
+          "heading": "3. Responsabilidade do utilizador pelos projetos e aplicações",
+          "body": "Os utilizadores são inteiramente responsáveis pelos projetos, ficheiros, software e aplicações que criem, abram, modifiquem, compilem, assinem ou distribuam utilizando as aplicações.\n\nEsta responsabilidade inclui, entre outros aspetos:\n<ul><li>O conteúdo dos projetos, ficheiros e software.</li><li>A posse dos direitos e licenças necessários para utilizar código, bibliotecas e recursos.</li><li>O respeito pela propriedade intelectual, marcas registadas e direitos de autor.</li><li>A segurança das aplicações que criem ou distribuam.</li><li>A proteção dos dados e da privacidade dos utilizadores finais das suas aplicações.</li><li>O cumprimento das leis e regulamentos aplicáveis.</li><li>O teste das aplicações antes da sua publicação ou distribuição.</li><li>A obtenção das autorizações e dos consentimentos necessários.</li></ul>\nKlencod não é responsável pelo conteúdo criado, adicionado ou distribuído pelos utilizadores, nem pela utilização indevida das ferramentas ou dos resultados obtidos."
+        },
+        {
+          "heading": "4. Chaves de assinatura e aplicações compiladas",
+          "body": "As aplicações disponibilizam funcionalidades para compilar aplicações e assiná-las utilizando chaves de assinatura fornecidas pelo utilizador.\n\nOs utilizadores são responsáveis por terem o direito de utilizar as suas chaves de assinatura, protegerem os ficheiros das chaves e as palavras-passe, não partilharem credenciais de assinatura com partes não fiáveis, verificarem as aplicações compiladas antes da instalação ou distribuição e manterem cópias de segurança seguras.\n\nNa medida permitida por lei, Klencod não é responsável por chaves de assinatura perdidas, divulgadas ou utilizadas indevidamente, nem por problemas resultantes da perda de acesso às mesmas por parte de um utilizador."
+        },
+        {
+          "heading": "5. Serviços GitHub e compilações na nuvem",
+          "body": "Klencod IDE pode utilizar os serviços GitHub para executar compilações na nuvem através de repositórios e do GitHub Actions.\n\nOs utilizadores são responsáveis pela conta GitHub que associam, pelas permissões que concedem, pelos repositórios que selecionam, pelos ficheiros que carregam, pelas definições de visibilidade dos repositórios e pelo cumprimento dos termos e políticas do GitHub.\n\nAs compilações na nuvem podem exigir que os ficheiros do projeto sejam carregados para o repositório GitHub selecionado. Os utilizadores devem garantir que têm o direito de carregar e partilhar esses ficheiros.\n\nGitHub é um serviço independente de terceiros e aplicam-se os seus próprios termos e políticas."
+        },
+        {
+          "heading": "6. Serviços de inteligência artificial",
+          "body": "A aplicação pode permitir que os utilizadores se liguem a um fornecedor externo de IA através de um endereço de serviço, uma chave API e um modelo selecionado pelo utilizador.\n\nOs utilizadores são responsáveis por selecionar o fornecedor e analisar os respetivos termos e política de privacidade. A aplicação pode enviar dados do projeto, conteúdos de ficheiros, conversas ou anexos necessários para satisfazer um pedido do utilizador.\n\nOs utilizadores não devem enviar informações confidenciais nem dados pessoais que não tenham o direito de partilhar. Os resultados gerados por IA devem ser analisados e verificados antes de serem utilizados."
+        },
+        {
+          "heading": "7. Bibliotecas e ferramentas de terceiros",
+          "body": "A compilação de projetos pode depender de bibliotecas, ferramentas ou dependências de software fornecidas por terceiros e transferidas de repositórios externos.\n\nEstes componentes estão sujeitos às respetivas licenças e termos. Os utilizadores são responsáveis por garantir que a sua utilização e distribuição cumprem essas licenças.\n\nA disponibilização de uma biblioteca ou ferramenta através de uma aplicação não significa que Klencod seja titular da mesma ou conceda uma licença adicional para a sua utilização."
+        },
+        {
+          "heading": "8. Propriedade intelectual",
+          "body": "Os direitos de propriedade intelectual sobre as aplicações Klencod, a marca, os designs e os componentes originais pertencem aos respetivos titulares dos direitos.\n\nEstes Termos não conferem aos utilizadores a propriedade das aplicações, da marca ou dos componentes originais Klencod.\n\nKlencod não reivindica a propriedade de projetos, código ou ficheiros criados independentemente pelos utilizadores ou adicionados aos seus projetos, sem prejuízo dos direitos de terceiros e das licenças aplicáveis a esses materiais."
+        },
+        {
+          "heading": "9. Disponibilidade e atualizações",
+          "body": "As aplicações podem ser atualizadas, e as funcionalidades podem ser alteradas, adicionadas ou descontinuadas.\n\nKlencod procura melhorar a estabilidade e a funcionalidade das aplicações, mas não garante que todas as funcionalidades funcionem sem erros ou interrupções em todos os dispositivos, versões do Android ou projetos.\n\nOs resultados podem variar consoante o dispositivo, o ambiente de compilação, as versões das ferramentas e as dependências utilizadas."
+        },
+        {
+          "heading": "10. Limitação de responsabilidade",
+          "body": "As aplicações são disponibilizadas como ferramentas para ajudar no desenvolvimento de software e na compilação de projetos.\n\nNa medida permitida pela lei aplicável, Klencod não é responsável por danos decorrentes da utilização indevida das aplicações; de projetos ou aplicações criados ou distribuídos pelos utilizadores; de erros no código dos utilizadores ou em bibliotecas de terceiros; da perda de ficheiros, dados ou chaves de assinatura; de definições do GitHub ou de serviços externos; de resultados ou erros de serviços de IA; de interrupções ou alterações de políticas que afetem serviços externos; ou de incompatibilidades entre um ambiente de compilação e o dispositivo ou projeto de um utilizador.\n\nNada nestes Termos exclui ou limita responsabilidades que não possam ser legalmente excluídas ou limitadas."
+        },
+        {
+          "heading": "11. Utilização indevida proibida",
+          "body": "Os utilizadores não devem utilizar as aplicações para criar, modificar, compilar ou distribuir software utilizado para cometer fraudes, obter acesso não autorizado, roubar dados, espiar, distribuir malware, infringir os direitos de terceiros ou violar as leis aplicáveis.\n\nOs utilizadores são os únicos responsáveis por qualquer utilização ilegal ou prejudicial que façam das aplicações."
+        },
+        {
+          "heading": "12. Privacidade",
+          "body": "O tratamento das informações associadas às aplicações é descrito na Política de Privacidade da Klencod.\n\nOs utilizadores devem consultar a Política de Privacidade para compreender que informações podem ser enviadas para serviços externos quando utilizam funcionalidades como as compilações na nuvem e o assistente de IA."
+        },
+        {
+          "heading": "13. Alterações a estes Termos",
+          "body": "Estes Termos podem ser atualizados à medida que as aplicações evoluem, são introduzidas novas funcionalidades ou são necessárias atualizações para cumprir requisitos legais.\n\nAs versões atualizadas serão publicadas através dos canais oficiais da Klencod."
+        },
+        {
+          "heading": "14. Cessação da utilização",
+          "body": "Os utilizadores podem deixar de utilizar as aplicações a qualquer momento e podem desinstalá-las através do processo de remoção de aplicações do sistema Android.\n\nA desinstalação das aplicações não elimina necessariamente ficheiros, projetos ou dados anteriormente guardados noutras localizações de armazenamento ou carregados para serviços externos. Os utilizadores são responsáveis pela gestão desses ficheiros e dados."
+        },
+        {
+          "heading": "15. Lei aplicável",
+          "body": "Estes Termos são interpretados e aplicados em conformidade com as leis aplicáveis, respeitando as disposições obrigatórias de proteção dos consumidores e outras normas jurídicas imperativas aplicáveis ao utilizador."
+        },
+        {
+          "heading": "16. Contacto",
+          "body": "Em caso de dúvidas sobre estes Termos de Utilização, os utilizadores podem contactar Klencod através dos seus canais oficiais de comunicação."
+        }
+      ],
+      "nav": {
+        "privacy": "Privacidade",
+        "terms": "Termos",
+        "home": "Início",
+        "ide": "Klencod IDE",
+        "engine": "Klencod Engine",
+        "releases": "Versões",
+        "ownership": "Titularidade",
+        "downloads": "Transferências",
+        "footer": "Rodapé",
+        "updated": "Última atualização:",
+        "entity": "Desenvolvedor e parte responsável:"
+      }
+    }
+  },
+  "zh": {
+    "privacy": {
+      "title": "隐私政策",
+      "eyebrow": "法律",
+      "sections": [
+        {
+          "heading": "1. 应用程序的性质",
+          "body": "Klencod IDE 是一个开发环境，允许用户创建、编辑、管理和构建软件项目。Klencod Engine 是一个独立的构建引擎，用于执行受支持的本地构建操作。\n\nKlencod 不运营用于处理或集中存储用户数据或项目的专用服务器。当某项功能需要时，应用程序可能会与外部服务通信，包括 GitHub、用户选择的 AI 服务提供商以及软件依赖项仓库。"
+        },
+        {
+          "heading": "2. 所需权限",
+          "body": "应用程序会请求运行其功能所需的 Android 权限。权限可能因 Android 版本和所使用的功能而异。\n\n这些权限可能包括访问文件和存储空间、互联网和网络状态、通知、前台服务、安装应用程序包，以及特定功能所需的其他系统权限。\n\n这些权限用于提供应用程序的功能。请求这些权限并非为了收集个人数据或展示广告。"
+        },
+        {
+          "heading": "3. 文件和项目",
+          "body": "使用编辑和本地构建功能时，项目文件会在用户设备上进行本地处理。\n\n应用程序可能会在用于执行构建操作的存储位置中创建临时文件、请求文件、日志和构建输出。其中一些文件可能会保留，直至用户将其删除或可用的清理机制将其移除。\n\n用户有责任管理其文件和项目、保留备份，并检查其选择与外部服务共享或上传的任何文件。"
+        },
+        {
+          "heading": "4. GitHub 集成和云构建",
+          "body": "Klencod IDE 集成 GitHub，以访问仓库并通过 GitHub Actions 运行云构建。\n\n使用这些功能时，授权通过 GitHub 进行。应用程序可能会请求访问仓库和 GitHub Actions 工作流以及运行构建操作所需的 GitHub 权限。项目文件可能会上传至用户选择的 GitHub 仓库，构建日志和构建产物可能会从 GitHub 获取。\n\n上传到公开仓库的文件可能会根据该仓库的 GitHub 可见性设置向公众公开。GitHub 访问令牌使用 Android 加密机制（包括 Android Keystore）存储在应用程序中。\n\n由 GitHub 处理的数据和文件受 GitHub 自身条款和政策的约束。"
+        },
+        {
+          "heading": "5. 人工智能服务",
+          "body": "应用程序允许用户配置与兼容应用程序所支持的通用 API 的 AI 提供商之间的连接。用户需提供服务 Base URL、模型和 API 密钥。\n\n使用 AI 助手时，可能会将完成请求所需的信息发送给用户选择的提供商。这些信息可能包括用户的消息和指令、对话上下文、项目信息、文件内容以及用户选择的附件。\n\n某些请求可能会包含项目文件内容，以便为助手提供相关上下文。所提交信息的处理受用户选择的 AI 提供商的隐私政策和条款约束。\n\nAPI 密钥使用 Android 加密机制在本地存储。"
+        },
+        {
+          "heading": "6. 本地构建和依赖项下载",
+          "body": "本地构建使用 Klencod Engine，可能需要从 Google Maven、Maven Central 和 JitPack 等外部仓库下载工具、库或软件依赖项。\n\n因此，在准备构建环境或执行某些本地构建操作时，可能需要互联网连接。下载和外部服务受各自提供商的政策约束。"
+        },
+        {
+          "heading": "7. 签名密钥及相关数据",
+          "body": "应用程序提供用于管理应用程序签名密钥并在构建过程中使用这些密钥的功能。\n\n签名密钥数据使用 Android 安全和加密机制（包括 Android Keystore）存储。在本地构建期间，加密的签名数据可能会传输至 Klencod Engine，以完成构建过程。\n\n用户有责任保护其签名密钥和密码，并妥善保管安全备份。"
+        },
+        {
+          "heading": "8. 广告和跟踪",
+          "body": "Klencod IDE 和 Klencod Engine 不含广告。应用程序不会展示应用内广告。"
+        },
+        {
+          "heading": "9. 数据共享和出售",
+          "body": "Klencod 不运营用于集中收集或存储用户项目的专用服务器。\n\nKlencod 不出售用户的个人数据。当用户选择使用需要外部服务的功能时，信息可能会传输至外部服务，例如 GitHub、AI 提供商或软件依赖项仓库。此类信息依据相关第三方服务的政策进行处理。"
+        },
+        {
+          "heading": "10. 信息安全",
+          "body": "应用程序使用 Android 安全和加密机制来保护本地存储的某些敏感信息，包括访问令牌、API 密钥和签名密钥数据。\n\n无法保证任何存储或传输方式绝对安全。用户应确保设备安全，并避免向不可信方分享访问凭据或密码。"
+        },
+        {
+          "heading": "11. 用户责任",
+          "body": "用户有责任管理其使用应用程序创建、打开、修改、上传或构建的数据、文件和项目。\n\n用户还负责审查其授予外部服务的权限，以及其选择发送给这些服务的信息。"
+        },
+        {
+          "heading": "12. 本政策的变更",
+          "body": "当应用程序功能发生变化、推出新功能或法律要求必须更新时，本隐私政策可能会进行更新。\n\n更新后的版本将通过 Klencod 的官方渠道发布。"
+        },
+        {
+          "heading": "13. 联系方式",
+          "body": "如对本隐私政策或信息处理有疑问，用户可通过 Klencod 的官方沟通渠道联系 Klencod。"
+        }
+      ],
+      "nav": {
+        "privacy": "隐私政策",
+        "terms": "服务条款",
+        "home": "首页",
+        "ide": "IDE",
+        "engine": "引擎",
+        "releases": "版本发布",
+        "ownership": "所有权",
+        "downloads": "下载",
+        "footer": "页脚",
+        "updated": "最后更新：",
+        "entity": "开发者及责任方："
+      }
+    },
+    "terms": {
+      "title": "使用条款",
+      "eyebrow": "法律信息",
+      "sections": [
+        {
+          "heading": "1. 应用程序的范围",
+          "body": "Klencod IDE 是一种开发环境，允许用户创建、编辑、管理和构建软件项目。Klencod Engine 是一款独立的构建引擎，用于执行受支持的本地构建操作。\n\n提供这些工具是为了协助用户进行软件开发。提供这些工具并不意味着 Klencod 对用户创建的项目或应用程序承担责任。"
+        },
+        {
+          "heading": "2. 允许的使用方式",
+          "body": "用户可以使用这些应用程序开发、编辑、构建、测试和管理软件项目，但须遵守适用法律并尊重他人的知识产权和权利。\n\n不得将这些应用程序用于非法、有害或欺诈活动，也不得用于创建、修改或分发意图伤害他人或侵犯他人权利的软件。"
+        },
+        {
+          "heading": "3. 用户对项目和应用程序的责任",
+          "body": "用户对其使用这些应用程序创建、打开、修改、构建、签名或分发的项目、文件、软件和应用程序承担全部责任。\n\n此责任包括但不限于：\n<ul><li>项目、文件和软件的内容。</li><li>拥有使用代码、库和资源所需的权利和许可。</li><li>尊重知识产权、商标和版权。</li><li>其创建或分发的应用程序的安全性。</li><li>保护其应用程序最终用户的数据和隐私。</li><li>遵守适用法律法规。</li><li>在发布或分发应用程序之前对其进行测试。</li><li>取得所需的许可和同意。</li></ul>\nKlencod 对用户创建、添加或分发的内容，或对工具及其输出结果的滥用，不承担责任。"
+        },
+        {
+          "heading": "4. 签名密钥和构建的应用程序",
+          "body": "这些应用程序提供构建应用程序并使用用户提供的签名密钥为其签名的功能。\n\n用户负责确保其有权使用自己的签名密钥、保护密钥文件和密码、不向不可信方分享签名凭据、在安装或分发前检查构建的应用程序，并妥善保存安全备份。\n\n在法律允许的范围内，Klencod 不对签名密钥丢失、泄露或被滥用，或用户因此无法再访问签名密钥所导致的问题承担责任。"
+        },
+        {
+          "heading": "5. GitHub 服务和云端构建",
+          "body": "Klencod IDE 可能通过代码仓库和 GitHub Actions 使用 GitHub 服务执行云端构建。\n\n用户负责其连接的 GitHub 账户、授予的权限、选择的代码仓库、上传的文件、代码仓库的可见性设置，以及遵守 GitHub 的条款和政策。\n\n云端构建可能需要将项目文件上传至所选的 GitHub 代码仓库。用户必须确保自己有权上传和分享这些文件。\n\nGitHub 是独立的第三方服务，适用其自身的条款和政策。"
+        },
+        {
+          "heading": "6. 人工智能服务",
+          "body": "应用程序可能允许用户使用用户选择的服务地址、API 密钥和模型连接至外部 AI 提供商。\n\n用户负责选择提供商并查阅其条款和隐私政策。应用程序可能会发送为满足用户请求所需的项目数据、文件内容、对话或附件。\n\n用户不得提交其无权分享的机密信息或个人数据。使用 AI 生成的结果前，应当对其进行审查和核实。"
+        },
+        {
+          "heading": "7. 第三方库和工具",
+          "body": "构建项目可能依赖第三方提供并从外部代码仓库下载的库、工具或软件依赖项。\n\n这些组件受其各自的许可证和条款约束。用户负责确保其使用和分发行为符合这些许可证。\n\n通过应用程序提供某个库或工具，并不意味着 Klencod 拥有该库或工具，也不意味着 Klencod 就此授予额外许可。"
+        },
+        {
+          "heading": "8. 知识产权",
+          "body": "Klencod 应用程序、品牌、设计和原创组件的知识产权属于各自的权利持有人。\n\n本条款并未授予用户对应用程序、品牌或 Klencod 原创组件的所有权。\n\n在遵守第三方权利及适用于相关材料的许可证的前提下，Klencod 不主张拥有用户独立创建或添加至其项目中的项目、代码或文件。"
+        },
+        {
+          "heading": "9. 可用性和更新",
+          "body": "应用程序可能会更新，其功能也可能会变更、增加或停止提供。\n\nKlencod 致力于提升应用程序的稳定性和功能，但不保证所有功能在所有设备、Android 版本或项目上均能无错误或不中断地运行。\n\n结果可能因所用设备、构建环境、工具版本和依赖项而异。"
+        },
+        {
+          "heading": "10. 责任限制",
+          "body": "这些应用程序作为协助软件开发和项目构建的工具提供。\n\n在适用法律允许的范围内，Klencod 不对以下事项引起的损害承担责任：滥用应用程序；用户创建或分发的项目或应用程序；用户代码或第三方库中的错误；文件、数据或签名密钥丢失；GitHub 设置或外部服务；AI 服务的输出或错误；影响外部服务的中断或政策变更；或构建环境与用户设备或项目之间的不兼容。\n\n本条款中的任何内容均不排除或限制依法不得排除或限制的责任。"
+        },
+        {
+          "heading": "11. 禁止滥用",
+          "body": "用户不得使用这些应用程序创建、修改、构建或分发用于欺诈、未经授权访问、数据盗窃、监视、传播恶意软件、侵犯他人权利或违反适用法律的软件。\n\n用户对其对应用程序的任何非法或有害使用承担全部责任。"
+        },
+        {
+          "heading": "12. 隐私",
+          "body": "与应用程序相关的信息处理方式载于 Klencod 隐私政策。\n\n用户应查阅隐私政策，以了解使用云端构建和 AI 助手等功能时可能会向外部服务发送的信息。"
+        },
+        {
+          "heading": "13. 本条款的变更",
+          "body": "随着应用程序的开发、新功能的推出或为满足法律要求而进行的更新，本条款可能会更新。\n\n更新后的版本将通过 Klencod 的官方渠道发布。"
+        },
+        {
+          "heading": "14. 停止使用",
+          "body": "用户可以随时停止使用这些应用程序，并可通过 Android 系统的应用程序卸载流程将其卸载。\n\n卸载应用程序不一定会删除先前保存在其他存储位置或上传至外部服务的文件、项目或数据。用户负责管理这些文件和数据。"
+        },
+        {
+          "heading": "15. 管辖法律",
+          "body": "本条款应按照适用法律解释和适用，同时尊重适用于用户的强制性消费者保护条款及其他强制性法律规则。"
+        },
+        {
+          "heading": "16. 联系方式",
+          "body": "如对本使用条款有任何疑问，用户可通过 Klencod 的官方沟通渠道联系 Klencod。"
+        }
+      ],
+      "nav": {
+        "privacy": "隐私政策",
+        "terms": "使用条款",
+        "home": "首页",
+        "ide": "Klencod IDE",
+        "engine": "Klencod Engine",
+        "releases": "版本发布",
+        "ownership": "所有权",
+        "downloads": "下载",
+        "footer": "页脚",
+        "updated": "最后更新：",
+        "entity": "开发者及责任方："
+      }
+    }
+  },
+  "hi": {
+    "privacy": {
+      "title": "गोपनीयता नीति",
+      "eyebrow": "गोपनीयता",
+      "sections": [
+        {
+          "heading": "1. अनुप्रयोगों की प्रकृति",
+          "body": "Klencod IDE एक विकास परिवेश है, जो उपयोगकर्ताओं को सॉफ़्टवेयर परियोजनाएँ बनाने, संपादित करने, प्रबंधित करने और बिल्ड करने की सुविधा देता है। Klencod Engine एक अलग बिल्ड इंजन है, जिसका उपयोग समर्थित स्थानीय बिल्ड कार्रवाइयाँ करने के लिए किया जाता है।\n\nKlencod उपयोगकर्ताओं के डेटा या परियोजनाओं को संसाधित करने अथवा केंद्रीय रूप से संग्रहीत करने के लिए कोई निजी सर्वर संचालित नहीं करता। जब किसी सुविधा के लिए आवश्यक हो, तब अनुप्रयोग बाहरी सेवाओं से संचार कर सकते हैं। इनमें GitHub, उपयोगकर्ता द्वारा चुना गया AI सेवा प्रदाता और सॉफ़्टवेयर निर्भरता रिपॉज़िटरी शामिल हैं।"
+        },
+        {
+          "heading": "2. आवश्यक अनुमतियाँ",
+          "body": "अनुप्रयोग अपनी सुविधाओं को संचालित करने के लिए आवश्यक Android अनुमतियाँ माँगते हैं। Android संस्करण और उपयोग की जा रही सुविधाओं के अनुसार अनुमतियाँ अलग-अलग हो सकती हैं।\n\nइनमें फ़ाइलों और स्टोरेज, इंटरनेट और नेटवर्क स्थिति, सूचनाओं, फ़ोरग्राउंड सेवाओं, अनुप्रयोग पैकेज स्थापित करने तथा विशिष्ट कार्यों के लिए आवश्यक अन्य सिस्टम अनुमतियों तक पहुँच शामिल हो सकती है।\n\nइन अनुमतियों का उपयोग अनुप्रयोगों की कार्यक्षमता प्रदान करने के लिए किया जाता है। ये व्यक्तिगत डेटा एकत्र करने या विज्ञापन दिखाने के उद्देश्य से नहीं माँगी जातीं।"
+        },
+        {
+          "heading": "3. फ़ाइलें और परियोजनाएँ",
+          "body": "संपादन और स्थानीय बिल्ड सुविधाओं का उपयोग करते समय परियोजना फ़ाइलें उपयोगकर्ता के डिवाइस पर स्थानीय रूप से संसाधित की जाती हैं।\n\nबिल्ड कार्रवाइयाँ करने के लिए उपयोग किए जाने वाले स्टोरेज स्थानों में अनुप्रयोग अस्थायी फ़ाइलें, अनुरोधित फ़ाइलें, लॉग और बिल्ड आउटपुट बना सकते हैं। इनमें से कुछ फ़ाइलें तब तक बनी रह सकती हैं, जब तक उपयोगकर्ता उन्हें मिटा न दे या उपलब्ध सफ़ाई व्यवस्था उन्हें हटा न दे।\n\nउपयोगकर्ता अपनी फ़ाइलों और परियोजनाओं का प्रबंधन करने, बैकअप रखने तथा बाहरी सेवाओं के साथ साझा या अपलोड करने के लिए चुनी गई किसी भी फ़ाइल की जाँच करने के लिए ज़िम्मेदार हैं।"
+        },
+        {
+          "heading": "4. GitHub एकीकरण और क्लाउड बिल्ड",
+          "body": "Klencod IDE, रिपॉज़िटरी तक पहुँचने और GitHub Actions के माध्यम से क्लाउड बिल्ड चलाने के लिए GitHub के साथ एकीकृत है।\n\nइन सुविधाओं का उपयोग करने पर प्राधिकरण GitHub के माध्यम से होता है। अनुप्रयोग रिपॉज़िटरी और GitHub Actions वर्कफ़्लो तक पहुँचने तथा बिल्ड कार्रवाइयाँ चलाने के लिए आवश्यक GitHub अनुमतियाँ माँग सकता है। परियोजना फ़ाइलें उपयोगकर्ता द्वारा चुनी गई GitHub रिपॉज़िटरी पर अपलोड की जा सकती हैं और बिल्ड लॉग तथा आर्टिफ़ैक्ट GitHub से प्राप्त किए जा सकते हैं।\n\nकिसी सार्वजनिक रिपॉज़िटरी पर अपलोड की गई फ़ाइलें, उस रिपॉज़िटरी की GitHub दृश्यता सेटिंग के अनुसार जनता को दिखाई दे सकती हैं। GitHub पहुँच टोकन अनुप्रयोग में Android Keystore सहित Android एन्क्रिप्शन तंत्रों का उपयोग करके संग्रहीत किए जाते हैं।\n\nGitHub द्वारा संभाला गया डेटा और फ़ाइलें GitHub की अपनी शर्तों और नीतियों के अधीन हैं।"
+        },
+        {
+          "heading": "5. कृत्रिम बुद्धिमत्ता सेवाएँ",
+          "body": "अनुप्रयोग उपयोगकर्ताओं को ऐसे AI प्रदाता से कनेक्शन कॉन्फ़िगर करने की सुविधा देता है, जो अनुप्रयोग द्वारा समर्थित सामान्य API के अनुकूल हो। उपयोगकर्ता सेवा का Base URL, मॉडल और API key प्रदान करता है।\n\nAI सहायक का उपयोग किए जाने पर, अनुरोध पूरा करने के लिए आवश्यक जानकारी उपयोगकर्ता द्वारा चुने गए प्रदाता को भेजी जा सकती है। इसमें उपयोगकर्ता का संदेश और निर्देश, बातचीत का संदर्भ, परियोजना की जानकारी, फ़ाइलों की सामग्री तथा उपयोगकर्ता द्वारा चुने गए संलग्नक शामिल हो सकते हैं।\n\nकुछ अनुरोधों में सहायक को प्रासंगिक संदर्भ देने के लिए परियोजना फ़ाइलों की सामग्री शामिल हो सकती है। भेजी गई जानकारी का प्रबंधन उपयोगकर्ता द्वारा चुने गए AI प्रदाता की गोपनीयता नीति और शर्तों के अधीन है।\n\nAPI key Android एन्क्रिप्शन तंत्रों का उपयोग करके स्थानीय रूप से संग्रहीत की जाती है।"
+        },
+        {
+          "heading": "6. स्थानीय बिल्ड और निर्भरता डाउनलोड",
+          "body": "स्थानीय बिल्ड में Klencod Engine का उपयोग होता है और इसके लिए Google Maven, Maven Central तथा JitPack जैसी बाहरी रिपॉज़िटरी से टूल, लाइब्रेरी या सॉफ़्टवेयर निर्भरताएँ डाउनलोड करना आवश्यक हो सकता है।\n\nइसलिए, बिल्ड परिवेश तैयार करते समय या कुछ स्थानीय बिल्ड कार्रवाइयाँ करते समय इंटरनेट कनेक्शन आवश्यक हो सकता है। डाउनलोड और बाहरी सेवाएँ अपने-अपने प्रदाताओं की नीतियों के अधीन हैं।"
+        },
+        {
+          "heading": "7. हस्ताक्षर कुंजियाँ और संबंधित डेटा",
+          "body": "अनुप्रयोग अनुप्रयोग हस्ताक्षर कुंजियों का प्रबंधन करने और बिल्ड के दौरान उनका उपयोग करने की सुविधाएँ प्रदान करते हैं।\n\nहस्ताक्षर-कुंजी डेटा Android Keystore सहित Android सुरक्षा और एन्क्रिप्शन तंत्रों का उपयोग करके संग्रहीत किया जाता है। स्थानीय बिल्ड के दौरान, बिल्ड प्रक्रिया पूरी करने के लिए एन्क्रिप्ट किया गया हस्ताक्षर डेटा Klencod Engine को स्थानांतरित किया जा सकता है।\n\nउपयोगकर्ता अपनी हस्ताक्षर कुंजियों और पासवर्डों को सुरक्षित रखने तथा सुरक्षित बैकअप रखने के लिए ज़िम्मेदार हैं।"
+        },
+        {
+          "heading": "8. विज्ञापन और ट्रैकिंग",
+          "body": "Klencod IDE और Klencod Engine विज्ञापन-मुक्त हैं। अनुप्रयोगों में इन-ऐप विज्ञापन नहीं दिखाए जाते।"
+        },
+        {
+          "heading": "9. डेटा साझा करना और बिक्री",
+          "body": "Klencod उपयोगकर्ताओं की परियोजनाओं को केंद्रीय रूप से एकत्र करने या संग्रहीत करने के लिए कोई निजी सर्वर संचालित नहीं करता।\n\nKlencod उपयोगकर्ताओं का व्यक्तिगत डेटा नहीं बेचता। जब उपयोगकर्ता ऐसी सुविधाओं का उपयोग करना चुनते हैं जिनके लिए बाहरी सेवाओं की आवश्यकता होती है, जैसे GitHub, कोई AI प्रदाता या सॉफ़्टवेयर निर्भरता रिपॉज़िटरी, तब जानकारी बाहरी सेवाओं को भेजी जा सकती है। ऐसी जानकारी संबंधित तृतीय-पक्ष सेवाओं की नीतियों के अधीन संभाली जाती है।"
+        },
+        {
+          "heading": "10. सूचना सुरक्षा",
+          "body": "अनुप्रयोग स्थानीय रूप से संग्रहीत कुछ संवेदनशील जानकारी, जिसमें पहुँच टोकन, API keys और हस्ताक्षर-कुंजी डेटा शामिल हैं, की सुरक्षा के लिए Android सुरक्षा और एन्क्रिप्शन तंत्रों का उपयोग करते हैं।\n\nस्टोरेज या प्रेषण की किसी भी विधि के पूरी तरह सुरक्षित होने की गारंटी नहीं दी जा सकती। उपयोगकर्ताओं को अपने डिवाइस सुरक्षित रखने चाहिए और पहुँच संबंधी क्रेडेंशियल या पासवर्ड अविश्वसनीय पक्षों के साथ साझा करने से बचना चाहिए।"
+        },
+        {
+          "heading": "11. उपयोगकर्ता की ज़िम्मेदारी",
+          "body": "अनुप्रयोगों का उपयोग करके बनाई गई, खोली गई, संशोधित की गई, अपलोड की गई या बिल्ड की गई सामग्री, फ़ाइलों और परियोजनाओं के लिए उपयोगकर्ता ज़िम्मेदार हैं।\n\nउपयोगकर्ता बाहरी सेवाओं को दी गई अनुमतियों की समीक्षा करने और उन सेवाओं को भेजने के लिए चुनी गई जानकारी के लिए भी ज़िम्मेदार हैं।"
+        },
+        {
+          "heading": "12. इस नीति में परिवर्तन",
+          "body": "अनुप्रयोग की सुविधाओं में बदलाव होने, नई सुविधाएँ शुरू किए जाने या कानूनी आवश्यकताओं के कारण अद्यतन आवश्यक होने पर इस गोपनीयता नीति को अद्यतन किया जा सकता है।\n\nअद्यतन संस्करण Klencod के आधिकारिक माध्यमों से प्रकाशित किए जाएँगे।"
+        },
+        {
+          "heading": "13. संपर्क",
+          "body": "इस गोपनीयता नीति या जानकारी के प्रबंधन से संबंधित प्रश्नों के लिए, उपयोगकर्ता Klencod से उसके आधिकारिक संचार माध्यमों के ज़रिए संपर्क कर सकते हैं।"
+        }
+      ],
+      "nav": {
+        "privacy": "गोपनीयता नीति",
+        "terms": "उपयोग की शर्तें",
+        "home": "मुख्य पृष्ठ",
+        "ide": "Klencod IDE",
+        "engine": "Klencod Engine",
+        "releases": "रिलीज़",
+        "ownership": "स्वामित्व",
+        "downloads": "डाउनलोड",
+        "footer": "फ़ुटर",
+        "updated": "अंतिम अद्यतन:",
+        "entity": "डेवलपर और उत्तरदायी पक्ष:"
+      }
+    },
+    "terms": {
+      "title": "उपयोग की शर्तें",
+      "eyebrow": "कानूनी",
+      "sections": [
+        {
+          "heading": "1. अनुप्रयोगों का दायरा",
+          "body": "Klencod IDE एक विकास परिवेश है, जो उपयोगकर्ताओं को सॉफ़्टवेयर परियोजनाएँ बनाने, संपादित करने, प्रबंधित करने और बिल्ड करने की सुविधा देता है। Klencod Engine एक अलग बिल्ड इंजन है, जिसका उपयोग समर्थित स्थानीय बिल्ड संचालन करने के लिए किया जाता है।\n\nये उपकरण सॉफ़्टवेयर विकास में उपयोगकर्ताओं की सहायता के लिए उपलब्ध कराए जाते हैं। इनकी उपलब्धता का अर्थ यह नहीं है कि Klencod उपयोगकर्ताओं द्वारा बनाई गई परियोजनाओं या अनुप्रयोगों की ज़िम्मेदारी लेता है।"
+        },
+        {
+          "heading": "2. अनुमत उपयोग",
+          "body": "उपयोगकर्ता अनुप्रयोगों का उपयोग सॉफ़्टवेयर परियोजनाओं के विकास, संपादन, बिल्ड, परीक्षण और प्रबंधन के लिए कर सकते हैं, बशर्ते वे लागू कानूनों का पालन करें और दूसरों की बौद्धिक संपदा तथा अधिकारों का सम्मान करें।\n\nअनुप्रयोगों का उपयोग अवैध, हानिकारक या धोखाधड़ी वाली गतिविधियों के लिए, अथवा ऐसा सॉफ़्टवेयर बनाने, संशोधित करने या वितरित करने के लिए नहीं किया जाना चाहिए जिसका उद्देश्य दूसरों को नुकसान पहुँचाना या उनके अधिकारों का उल्लंघन करना हो।"
+        },
+        {
+          "heading": "3. परियोजनाओं और अनुप्रयोगों के लिए उपयोगकर्ता की ज़िम्मेदारी",
+          "body": "अनुप्रयोगों का उपयोग करके उपयोगकर्ता जिन परियोजनाओं, फ़ाइलों, सॉफ़्टवेयर और अनुप्रयोगों को बनाते, खोलते, संशोधित करते, बिल्ड करते, हस्ताक्षरित करते या वितरित करते हैं, उनकी पूरी ज़िम्मेदारी उपयोगकर्ताओं की है।\n\nइस ज़िम्मेदारी में निम्नलिखित शामिल हैं, लेकिन इन्हीं तक सीमित नहीं हैं:\n<ul><li>परियोजनाओं, फ़ाइलों और सॉफ़्टवेयर की सामग्री।</li><li>कोड, लाइब्रेरी और संसाधनों का उपयोग करने के लिए आवश्यक अधिकार और लाइसेंस होना।</li><li>बौद्धिक संपदा, ट्रेडमार्क और कॉपीराइट का सम्मान करना।</li><li>उनके द्वारा बनाए या वितरित किए गए अनुप्रयोगों की सुरक्षा।</li><li>उनके अनुप्रयोगों के अंतिम उपयोगकर्ताओं के डेटा और गोपनीयता की रक्षा करना।</li><li>लागू कानूनों और विनियमों का पालन करना।</li><li>अनुप्रयोगों को प्रकाशित या वितरित करने से पहले उनका परीक्षण करना।</li><li>आवश्यक अनुमतियाँ और सहमतियाँ प्राप्त करना।</li></ul>\nKlencod उपयोगकर्ताओं द्वारा बनाई, जोड़ी या वितरित की गई सामग्री, या उपकरणों के दुरुपयोग अथवा उनसे प्राप्त परिणामों के लिए ज़िम्मेदार नहीं है।"
+        },
+        {
+          "heading": "4. हस्ताक्षर कुंजियाँ और बिल्ड किए गए अनुप्रयोग",
+          "body": "अनुप्रयोगों में ऐसे अनुप्रयोग बिल्ड करने और उपयोगकर्ता द्वारा दी गई हस्ताक्षर कुंजियों से उन पर हस्ताक्षर करने की सुविधाएँ हैं।\n\nउपयोगकर्ता यह सुनिश्चित करने, कि उन्हें अपनी हस्ताक्षर कुंजियों का उपयोग करने का अधिकार है; कुंजी फ़ाइलों और पासवर्डों की सुरक्षा करने; अविश्वसनीय पक्षों के साथ हस्ताक्षर संबंधी क्रेडेंशियल साझा न करने; बिल्ड किए गए अनुप्रयोगों को इंस्टॉल या वितरित करने से पहले जाँचने; और सुरक्षित बैकअप रखने के लिए ज़िम्मेदार हैं।\n\nकानून द्वारा अनुमत सीमा तक, खोई हुई, उजागर हुई या दुरुपयोग की गई हस्ताक्षर कुंजियों, या उपयोगकर्ता द्वारा उन तक पहुँच खोने से उत्पन्न समस्याओं के लिए Klencod ज़िम्मेदार नहीं है।"
+        },
+        {
+          "heading": "5. GitHub सेवाएँ और क्लाउड बिल्ड",
+          "body": "Klencod IDE रिपॉज़िटरी और GitHub Actions के माध्यम से क्लाउड बिल्ड करने के लिए GitHub सेवाओं का उपयोग कर सकता है।\n\nउपयोगकर्ता अपने द्वारा कनेक्ट किए गए GitHub खाते, दी गई अनुमतियों, चुनी गई रिपॉज़िटरी, अपलोड की गई फ़ाइलों, रिपॉज़िटरी की दृश्यता सेटिंग्स, और GitHub की शर्तों तथा नीतियों के अनुपालन के लिए ज़िम्मेदार हैं।\n\nक्लाउड बिल्ड के लिए परियोजना फ़ाइलों को चुनी गई GitHub रिपॉज़िटरी में अपलोड करना आवश्यक हो सकता है। उपयोगकर्ताओं को यह सुनिश्चित करना होगा कि उन्हें उन फ़ाइलों को अपलोड और साझा करने का अधिकार है।\n\nGitHub एक स्वतंत्र तृतीय-पक्ष सेवा है और उसकी अपनी शर्तें तथा नीतियाँ लागू होती हैं।"
+        },
+        {
+          "heading": "6. कृत्रिम बुद्धिमत्ता सेवाएँ",
+          "body": "अनुप्रयोग उपयोगकर्ताओं को उनकी चुनी हुई सेवा के पते, API key और मॉडल का उपयोग करके किसी बाहरी AI प्रदाता से कनेक्ट करने की सुविधा दे सकता है।\n\nउपयोगकर्ता प्रदाता चुनने और उसकी शर्तों तथा गोपनीयता नीति की समीक्षा करने के लिए ज़िम्मेदार हैं। उपयोगकर्ता के अनुरोध को पूरा करने के लिए आवश्यक परियोजना डेटा, फ़ाइल की सामग्री, वार्तालाप या अटैचमेंट अनुप्रयोग द्वारा भेजे जा सकते हैं।\n\nउपयोगकर्ताओं को ऐसी गोपनीय जानकारी या व्यक्तिगत डेटा सबमिट नहीं करना चाहिए जिसे साझा करने का उन्हें अधिकार नहीं है। AI द्वारा तैयार किए गए परिणामों का उपयोग करने से पहले उनकी समीक्षा और पुष्टि की जानी चाहिए।"
+        },
+        {
+          "heading": "7. तृतीय-पक्ष लाइब्रेरी और उपकरण",
+          "body": "परियोजनाओं को बिल्ड करने के लिए तृतीय पक्षों द्वारा उपलब्ध कराई गई और बाहरी रिपॉज़िटरी से डाउनलोड की गई लाइब्रेरी, उपकरणों या सॉफ़्टवेयर निर्भरताओं की आवश्यकता हो सकती है।\n\nये घटक अपने-अपने लाइसेंसों और शर्तों के अधीन हैं। यह सुनिश्चित करना उपयोगकर्ताओं की ज़िम्मेदारी है कि उनका उपयोग और वितरण उन लाइसेंसों के अनुरूप हो।\n\nकिसी अनुप्रयोग के माध्यम से लाइब्रेरी या उपकरण उपलब्ध कराने का अर्थ यह नहीं है कि Klencod उसका स्वामी है या उसके लिए कोई अतिरिक्त लाइसेंस देता है।"
+        },
+        {
+          "heading": "8. बौद्धिक संपदा",
+          "body": "Klencod अनुप्रयोगों, ब्रांड, डिज़ाइनों और मूल घटकों में बौद्धिक संपदा के अधिकार उनके संबंधित अधिकारधारकों के हैं।\n\nये शर्तें उपयोगकर्ताओं को अनुप्रयोगों, ब्रांड या मूल Klencod घटकों का स्वामित्व प्रदान नहीं करती हैं।\n\nKlencod उपयोगकर्ताओं द्वारा स्वतंत्र रूप से बनाई गई या उनकी परियोजनाओं में जोड़ी गई परियोजनाओं, कोड या फ़ाइलों के स्वामित्व का दावा नहीं करता, जो उन सामग्रियों पर लागू तृतीय पक्षों के अधिकारों और लाइसेंसों के अधीन है।"
+        },
+        {
+          "heading": "9. उपलब्धता और अपडेट",
+          "body": "अनुप्रयोगों को अपडेट किया जा सकता है और सुविधाओं में बदलाव किया जा सकता है, उन्हें जोड़ा जा सकता है या बंद किया जा सकता है।\n\nKlencod अनुप्रयोगों की स्थिरता और कार्यक्षमता बेहतर बनाने का प्रयास करता है, लेकिन यह गारंटी नहीं देता कि प्रत्येक सुविधा सभी डिवाइसों, Android संस्करणों या परियोजनाओं पर त्रुटियों या रुकावटों के बिना काम करेगी।\n\nडिवाइस, बिल्ड परिवेश, उपकरणों के संस्करणों और उपयोग की गई निर्भरताओं के आधार पर परिणाम अलग-अलग हो सकते हैं।"
+        },
+        {
+          "heading": "10. दायित्व की सीमा",
+          "body": "अनुप्रयोग सॉफ़्टवेयर विकास और परियोजनाओं के बिल्ड में सहायता करने वाले उपकरणों के रूप में उपलब्ध कराए जाते हैं।\n\nलागू कानून द्वारा अनुमत सीमा तक, Klencod अनुप्रयोगों के दुरुपयोग से होने वाली क्षति; उपयोगकर्ताओं द्वारा बनाई या वितरित की गई परियोजनाओं या अनुप्रयोगों; उपयोगकर्ता के कोड या तृतीय-पक्ष लाइब्रेरी की त्रुटियों; फ़ाइलों, डेटा या हस्ताक्षर कुंजियों के खोने; GitHub सेटिंग्स या बाहरी सेवाओं; AI सेवा के परिणामों या त्रुटियों; बाहरी सेवाओं को प्रभावित करने वाली रुकावटों या नीति परिवर्तनों; या किसी बिल्ड परिवेश और उपयोगकर्ता के डिवाइस अथवा परियोजना के बीच असंगति के लिए ज़िम्मेदार नहीं है।\n\nइन शर्तों की कोई भी बात ऐसे दायित्व को बाहर नहीं करती या सीमित नहीं करती जिसे कानूनन बाहर करना या सीमित करना अनुमत नहीं है।"
+        },
+        {
+          "heading": "11. निषिद्ध दुरुपयोग",
+          "body": "उपयोगकर्ताओं को अनुप्रयोगों का उपयोग धोखाधड़ी, अनधिकृत पहुँच, डेटा की चोरी, जासूसी, मैलवेयर वितरण, दूसरों के अधिकारों के उल्लंघन या लागू कानूनों के उल्लंघन के लिए उपयोग किए जाने वाले सॉफ़्टवेयर को बनाने, संशोधित करने, बिल्ड करने या वितरित करने के लिए नहीं करना चाहिए।\n\nअनुप्रयोगों के किसी भी अवैध या हानिकारक उपयोग के लिए केवल उपयोगकर्ता ज़िम्मेदार हैं।"
+        },
+        {
+          "heading": "12. गोपनीयता",
+          "body": "अनुप्रयोगों से संबंधित जानकारी को कैसे संभाला जाता है, इसका वर्णन Klencod की गोपनीयता नीति में किया गया है।\n\nक्लाउड बिल्ड और AI सहायक जैसी सुविधाओं का उपयोग करते समय बाहरी सेवाओं को कौन-सी जानकारी भेजी जा सकती है, यह समझने के लिए उपयोगकर्ताओं को गोपनीयता नीति की समीक्षा करनी चाहिए।"
+        },
+        {
+          "heading": "13. इन शर्तों में बदलाव",
+          "body": "अनुप्रयोगों के विकास, नई सुविधाओं की शुरुआत या कानूनी आवश्यकताओं को पूरा करने के लिए आवश्यक अपडेट के अनुसार इन शर्तों को अपडेट किया जा सकता है।\n\nअपडेट किए गए संस्करण Klencod के आधिकारिक माध्यमों से प्रकाशित किए जाएँगे।"
+        },
+        {
+          "heading": "14. उपयोग बंद करना",
+          "body": "उपयोगकर्ता किसी भी समय अनुप्रयोगों का उपयोग बंद कर सकते हैं और Android सिस्टम की अनुप्रयोग हटाने की प्रक्रिया का उपयोग करके उन्हें अनइंस्टॉल कर सकते हैं।\n\nअनुप्रयोगों को अनइंस्टॉल करने से अन्य स्टोरेज स्थानों में पहले से सहेजी गई या बाहरी सेवाओं पर अपलोड की गई फ़ाइलें, परियोजनाएँ या डेटा आवश्यक रूप से हट नहीं जाते। उन फ़ाइलों और डेटा का प्रबंधन करने की ज़िम्मेदारी उपयोगकर्ताओं की है।"
+        },
+        {
+          "heading": "15. लागू कानून",
+          "body": "इन शर्तों की व्याख्या और इन्हें लागू करना लागू कानूनों के अनुसार होगा, साथ ही उपभोक्ता संरक्षण के अनिवार्य प्रावधानों और उपयोगकर्ता पर लागू होने वाले अन्य अनिवार्य कानूनी नियमों का सम्मान किया जाएगा।"
+        },
+        {
+          "heading": "16. संपर्क",
+          "body": "इन उपयोग की शर्तों के बारे में प्रश्नों के लिए उपयोगकर्ता Klencod से उसके आधिकारिक संचार माध्यमों के ज़रिए संपर्क कर सकते हैं।"
+        }
+      ],
+      "nav": {
+        "privacy": "गोपनीयता नीति",
+        "terms": "उपयोग की शर्तें",
+        "home": "मुख्य पृष्ठ",
+        "ide": "Klencod IDE",
+        "engine": "Klencod Engine",
+        "releases": "रिलीज़",
+        "ownership": "स्वामित्व",
+        "downloads": "डाउनलोड",
+        "footer": "पादलेख",
+        "updated": "अंतिम अपडेट:",
+        "entity": "डेवलपर और उत्तरदायी पक्ष:"
+      }
+    }
+  },
+  "fr": {
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "eyebrow": "Confidentialité",
+      "sections": [
+        {
+          "heading": "1. Nature des applications",
+          "body": "Klencod IDE est un environnement de développement qui permet aux utilisateurs de créer, modifier, gérer et compiler des projets logiciels. Klencod Engine est un moteur de compilation distinct utilisé pour effectuer les opérations de compilation locale prises en charge.\n\nKlencod n’exploite aucun serveur privé destiné au traitement ou au stockage centralisé des données ou des projets des utilisateurs. Les applications peuvent communiquer avec des services externes lorsqu’une fonctionnalité l’exige, notamment GitHub, le fournisseur de services d’IA choisi par l’utilisateur et des dépôts de dépendances logicielles."
+        },
+        {
+          "heading": "2. Autorisations requises",
+          "body": "Les applications demandent les autorisations Android nécessaires au fonctionnement de leurs fonctionnalités. Ces autorisations peuvent varier selon la version d’Android et les fonctionnalités utilisées.\n\nElles peuvent notamment inclure l’accès aux fichiers et au stockage, à Internet et à l’état du réseau, aux notifications, aux services de premier plan, à l’installation de packages d’applications, ainsi qu’à d’autres autorisations système requises par certaines fonctions.\n\nCes autorisations servent à fournir les fonctionnalités des applications. Elles ne sont pas demandées dans le but de collecter des données personnelles ou d’afficher des publicités."
+        },
+        {
+          "heading": "3. Fichiers et projets",
+          "body": "Les fichiers de projet sont traités localement sur l’appareil de l’utilisateur lors de l’utilisation des fonctionnalités de modification et de compilation locale.\n\nLes applications peuvent créer des fichiers temporaires, des fichiers de requête, des journaux et des résultats de compilation dans des emplacements de stockage utilisés pour effectuer les opérations de compilation. Certains de ces fichiers peuvent être conservés jusqu’à ce que l’utilisateur les supprime ou qu’un mécanisme de nettoyage disponible les supprime.\n\nLes utilisateurs sont responsables de la gestion de leurs fichiers et projets, de la conservation de copies de sauvegarde et de la vérification des fichiers qu’ils choisissent de partager ou de téléverser vers des services externes."
+        },
+        {
+          "heading": "4. Intégration de GitHub et compilations dans le cloud",
+          "body": "Klencod IDE s’intègre à GitHub pour accéder aux dépôts et exécuter des compilations dans le cloud via GitHub Actions.\n\nLorsque ces fonctionnalités sont utilisées, l’autorisation est effectuée par l’intermédiaire de GitHub. L’application peut demander les autorisations GitHub nécessaires pour accéder aux dépôts et aux workflows GitHub Actions et pour exécuter des opérations de compilation. Des fichiers de projet peuvent être téléversés vers le dépôt GitHub sélectionné par l’utilisateur, et des journaux et artefacts de compilation peuvent être récupérés depuis GitHub.\n\nLes fichiers téléversés vers un dépôt public peuvent être visibles du public selon les paramètres de visibilité GitHub du dépôt. Les jetons d’accès GitHub sont stockés dans l’application au moyen de mécanismes de chiffrement Android, notamment Android Keystore.\n\nLes données et fichiers traités par GitHub sont soumis aux propres conditions et politiques de GitHub."
+        },
+        {
+          "heading": "5. Services d’intelligence artificielle",
+          "body": "L’application permet aux utilisateurs de configurer une connexion à un fournisseur d’IA compatible avec l’API générale prise en charge par l’application. L’utilisateur fournit la Base URL du service, le modèle et la clé API.\n\nLorsque l’assistant IA est utilisé, les informations nécessaires pour répondre à la demande peuvent être envoyées au fournisseur choisi par l’utilisateur. Il peut s’agir du message et des instructions de l’utilisateur, du contexte de la conversation, d’informations sur le projet, du contenu de fichiers et de pièces jointes sélectionnées par l’utilisateur.\n\nCertaines demandes peuvent inclure le contenu de fichiers du projet afin de fournir à l’assistant un contexte pertinent. Le traitement des informations soumises est régi par la politique de confidentialité et les conditions du fournisseur d’IA choisi par l’utilisateur.\n\nLa clé API est stockée localement au moyen de mécanismes de chiffrement Android."
+        },
+        {
+          "heading": "6. Compilations locales et téléchargements de dépendances",
+          "body": "Les compilations locales utilisent Klencod Engine et peuvent nécessiter le téléchargement d’outils, de bibliothèques ou de dépendances logicielles depuis des dépôts externes tels que Google Maven, Maven Central et JitPack.\n\nUne connexion Internet peut donc être nécessaire lors de la préparation de l’environnement de compilation ou de certaines opérations de compilation locale. Les téléchargements et les services externes sont soumis aux politiques de leurs fournisseurs respectifs."
+        },
+        {
+          "heading": "7. Clés de signature et données associées",
+          "body": "Les applications proposent des fonctionnalités permettant de gérer les clés de signature d’applications et de les utiliser lors des compilations.\n\nLes données relatives aux clés de signature sont stockées au moyen de mécanismes de sécurité et de chiffrement Android, notamment Android Keystore. Lors d’une compilation locale, des données de signature chiffrées peuvent être transférées à Klencod Engine afin de mener à bien le processus de compilation.\n\nLes utilisateurs sont responsables de la protection de leurs clés de signature et de leurs mots de passe, ainsi que de la conservation de copies de sauvegarde sécurisées."
+        },
+        {
+          "heading": "8. Publicité et suivi",
+          "body": "Klencod IDE et Klencod Engine sont exempts de publicité. Les applications n’affichent aucune publicité intégrée."
+        },
+        {
+          "heading": "9. Partage et vente de données",
+          "body": "Klencod n’exploite aucun serveur privé destiné à collecter ou à stocker de manière centralisée les projets des utilisateurs.\n\nKlencod ne vend pas les données personnelles des utilisateurs. Des informations peuvent être transmises à des services externes lorsque les utilisateurs choisissent d’utiliser des fonctionnalités qui nécessitent ces services, tels que GitHub, un fournisseur d’IA ou des dépôts de dépendances logicielles. Ces informations sont traitées conformément aux politiques des services tiers concernés."
+        },
+        {
+          "heading": "10. Sécurité des informations",
+          "body": "Les applications utilisent des mécanismes de sécurité et de chiffrement Android pour protéger certaines informations sensibles stockées localement, notamment les jetons d’accès, les clés API et les données relatives aux clés de signature.\n\nAucune méthode de stockage ou de transmission ne peut être garantie comme étant totalement sécurisée. Les utilisateurs doivent sécuriser leurs appareils et éviter de communiquer des identifiants d’accès ou des mots de passe à des tiers auxquels ils ne font pas confiance."
+        },
+        {
+          "heading": "11. Responsabilité de l’utilisateur",
+          "body": "Les utilisateurs sont responsables des données, fichiers et projets qu’ils créent, ouvrent, modifient, téléversent ou compilent au moyen des applications.\n\nLes utilisateurs sont également responsables de vérifier les autorisations qu’ils accordent aux services externes et les informations qu’ils choisissent d’envoyer à ces services."
+        },
+        {
+          "heading": "12. Modifications de la présente politique",
+          "body": "La présente Politique de confidentialité peut être mise à jour lorsque les fonctionnalités des applications changent, que de nouvelles fonctionnalités sont introduites ou que des exigences légales rendent une mise à jour nécessaire.\n\nLes versions mises à jour seront publiées par les canaux officiels de Klencod."
+        },
+        {
+          "heading": "13. Contact",
+          "body": "Pour toute question concernant la présente Politique de confidentialité ou le traitement des informations, les utilisateurs peuvent contacter Klencod par l’intermédiaire de ses canaux de communication officiels."
+        }
+      ],
+      "nav": {
+        "privacy": "Confidentialité",
+        "terms": "Conditions d’utilisation",
+        "home": "Accueil",
+        "ide": "Klencod IDE",
+        "engine": "Klencod Engine",
+        "releases": "Versions",
+        "ownership": "Propriété",
+        "downloads": "Téléchargements",
+        "footer": "Informations légales",
+        "updated": "Dernière mise à jour :",
+        "entity": "Développeur et partie responsable :"
+      }
+    },
+    "terms": {
+      "title": "Conditions d’utilisation",
+      "eyebrow": "JURIDIQUE",
+      "sections": [
+        {
+          "heading": "1. Champ d’application des applications",
+          "body": "Klencod IDE est un environnement de développement qui permet aux utilisateurs de créer, modifier, gérer et compiler des projets logiciels. Klencod Engine est un moteur de compilation distinct utilisé pour effectuer les opérations de compilation locale prises en charge.\n\nCes outils sont fournis pour aider les utilisateurs dans le développement de logiciels. Leur disponibilité ne signifie pas que Klencod assume la responsabilité des projets ou des applications créés par les utilisateurs."
+        },
+        {
+          "heading": "2. Utilisation autorisée",
+          "body": "Les utilisateurs peuvent utiliser les applications pour développer, modifier, compiler, tester et gérer des projets logiciels, à condition de respecter les lois applicables ainsi que la propriété intellectuelle et les droits d’autrui.\n\nLes applications ne doivent pas être utilisées à des fins illégales, préjudiciables ou frauduleuses, ni pour créer, modifier ou distribuer des logiciels destinés à nuire à autrui ou à porter atteinte à ses droits."
+        },
+        {
+          "heading": "3. Responsabilité des utilisateurs concernant les projets et les applications",
+          "body": "Les utilisateurs sont entièrement responsables des projets, fichiers, logiciels et applications qu’ils créent, ouvrent, modifient, compilent, signent ou distribuent au moyen des applications.\n\nCette responsabilité comprend, sans s’y limiter :\n<ul><li>Le contenu des projets, fichiers et logiciels.</li><li>La détention des droits et licences nécessaires pour utiliser du code, des bibliothèques et des ressources.</li><li>Le respect de la propriété intellectuelle, des marques et des droits d’auteur.</li><li>La sécurité des applications qu’ils créent ou distribuent.</li><li>La protection des données et de la vie privée des utilisateurs finaux de leurs applications.</li><li>Le respect des lois et règlements applicables.</li><li>Le test des applications avant leur publication ou leur distribution.</li><li>L’obtention des autorisations et consentements nécessaires.</li></ul>\nKlencod n’est pas responsable du contenu créé, ajouté ou distribué par les utilisateurs, ni de l’utilisation abusive des outils ou des résultats qui en découlent."
+        },
+        {
+          "heading": "4. Clés de signature et applications compilées",
+          "body": "Les applications proposent des fonctionnalités permettant de compiler des applications et de les signer à l’aide de clés de signature fournies par l’utilisateur.\n\nLes utilisateurs sont responsables de leur droit d’utiliser leurs clés de signature, de la protection des fichiers de clés et des mots de passe, de ne pas communiquer leurs identifiants de signature à des parties non fiables, de vérifier les applications compilées avant leur installation ou leur distribution, et de conserver des sauvegardes sécurisées.\n\nDans la mesure permise par la loi, Klencod n’est pas responsable des clés de signature perdues, divulguées ou utilisées de manière abusive, ni des problèmes résultant de la perte par un utilisateur de l’accès à ces clés."
+        },
+        {
+          "heading": "5. Services GitHub et compilations dans le cloud",
+          "body": "Klencod IDE peut utiliser les services GitHub pour effectuer des compilations dans le cloud au moyen de dépôts et de GitHub Actions.\n\nLes utilisateurs sont responsables du compte GitHub qu’ils connectent, des autorisations qu’ils accordent, des dépôts qu’ils sélectionnent, des fichiers qu’ils téléversent, des paramètres de visibilité des dépôts et du respect des conditions et politiques de GitHub.\n\nLes compilations dans le cloud peuvent nécessiter le téléversement des fichiers du projet vers le dépôt GitHub sélectionné. Les utilisateurs doivent s’assurer qu’ils ont le droit de téléverser et de partager ces fichiers.\n\nGitHub est un service tiers indépendant, et ses propres conditions et politiques s’appliquent."
+        },
+        {
+          "heading": "6. Services d’intelligence artificielle",
+          "body": "L’application peut permettre aux utilisateurs de se connecter à un fournisseur d’IA externe au moyen d’une adresse de service, d’une clé API et d’un modèle sélectionnés par l’utilisateur.\n\nLes utilisateurs sont responsables du choix du fournisseur et de la consultation de ses conditions et de sa politique de confidentialité. L’application peut envoyer les données du projet, le contenu des fichiers, les conversations ou les pièces jointes nécessaires pour répondre à une demande de l’utilisateur.\n\nLes utilisateurs ne doivent pas soumettre d’informations confidentielles ni de données personnelles qu’ils n’ont pas le droit de partager. Les résultats générés par l’IA doivent être examinés et vérifiés avant utilisation."
+        },
+        {
+          "heading": "7. Bibliothèques et outils tiers",
+          "body": "La compilation de projets peut dépendre de bibliothèques, d’outils ou de dépendances logicielles fournis par des tiers et téléchargés à partir de dépôts externes.\n\nCes composants sont soumis à leurs propres licences et conditions. Il incombe aux utilisateurs de veiller à ce que leur utilisation et leur distribution respectent ces licences.\n\nLa mise à disposition d’une bibliothèque ou d’un outil par l’intermédiaire d’une application ne signifie pas que Klencod en est propriétaire ni qu’elle accorde une licence supplémentaire sur cet élément."
+        },
+        {
+          "heading": "8. Propriété intellectuelle",
+          "body": "Les droits de propriété intellectuelle relatifs aux applications Klencod, à la marque, aux designs et aux composants originaux appartiennent à leurs titulaires respectifs.\n\nLes présentes Conditions ne confèrent aux utilisateurs aucun droit de propriété sur les applications, la marque ou les composants originaux de Klencod.\n\nKlencod ne revendique aucun droit de propriété sur les projets, le code ou les fichiers créés indépendamment par les utilisateurs ou ajoutés à leurs projets, sous réserve des droits des tiers et des licences applicables à ces éléments."
+        },
+        {
+          "heading": "9. Disponibilité et mises à jour",
+          "body": "Les applications peuvent être mises à jour, et des fonctionnalités peuvent être modifiées, ajoutées ou supprimées.\n\nKlencod s’efforce d’améliorer la stabilité et les fonctionnalités des applications, mais ne garantit pas que chaque fonctionnalité fonctionnera sans erreur ni interruption sur tous les appareils, toutes les versions d’Android ou tous les projets.\n\nLes résultats peuvent varier en fonction de l’appareil, de l’environnement de compilation, des versions des outils et des dépendances utilisés."
+        },
+        {
+          "heading": "10. Limitation de responsabilité",
+          "body": "Les applications sont fournies comme des outils destinés à aider au développement de logiciels et à la compilation de projets.\n\nDans la mesure permise par la loi applicable, Klencod n’est pas responsable des dommages résultant d’une utilisation abusive des applications ; des projets ou applications créés ou distribués par les utilisateurs ; des erreurs dans le code des utilisateurs ou dans les bibliothèques tierces ; de la perte de fichiers, de données ou de clés de signature ; des paramètres GitHub ou des services externes ; des résultats ou erreurs des services d’IA ; des interruptions ou changements de politique affectant des services externes ; ou de l’incompatibilité entre un environnement de compilation et l’appareil ou le projet d’un utilisateur.\n\nAucune disposition des présentes Conditions n’exclut ni ne limite une responsabilité qui ne peut légalement être exclue ou limitée."
+        },
+        {
+          "heading": "11. Utilisations abusives interdites",
+          "body": "Les utilisateurs ne doivent pas utiliser les applications pour créer, modifier, compiler ou distribuer des logiciels utilisés à des fins de fraude, d’accès non autorisé, de vol de données, d’espionnage, de distribution de logiciels malveillants, d’atteinte aux droits d’autrui ou de violation des lois applicables.\n\nLes utilisateurs sont seuls responsables de toute utilisation illégale ou préjudiciable qu’ils font des applications."
+        },
+        {
+          "heading": "12. Vie privée",
+          "body": "Le traitement des informations liées aux applications est décrit dans la Politique de confidentialité de Klencod.\n\nLes utilisateurs devraient consulter la Politique de confidentialité pour comprendre quelles informations peuvent être envoyées à des services externes lors de l’utilisation de fonctionnalités telles que les compilations dans le cloud et l’assistant IA."
+        },
+        {
+          "heading": "13. Modifications des présentes Conditions",
+          "body": "Les présentes Conditions peuvent être mises à jour à mesure que les applications évoluent, que de nouvelles fonctionnalités sont introduites ou que des mises à jour sont nécessaires pour répondre aux exigences légales.\n\nLes versions mises à jour seront publiées sur les canaux officiels de Klencod."
+        },
+        {
+          "heading": "14. Cessation de l’utilisation",
+          "body": "Les utilisateurs peuvent cesser d’utiliser les applications à tout moment et les désinstaller au moyen de la procédure de suppression des applications du système Android.\n\nLa désinstallation des applications ne supprime pas nécessairement les fichiers, projets ou données précédemment enregistrés dans d’autres emplacements de stockage ou téléversés vers des services externes. Il incombe aux utilisateurs de gérer ces fichiers et ces données."
+        },
+        {
+          "heading": "15. Droit applicable",
+          "body": "Les présentes Conditions sont interprétées et appliquées conformément aux lois applicables, dans le respect des dispositions impératives en matière de protection des consommateurs et des autres règles juridiques impératives applicables à l’utilisateur."
+        },
+        {
+          "heading": "16. Contact",
+          "body": "Pour toute question concernant les présentes Conditions d’utilisation, les utilisateurs peuvent contacter Klencod par l’intermédiaire de ses canaux de communication officiels."
+        }
+      ],
+      "nav": {
+        "privacy": "Politique de confidentialité",
+        "terms": "Conditions d’utilisation",
+        "home": "Accueil",
+        "ide": "IDE",
+        "engine": "Moteur",
+        "releases": "Versions",
+        "ownership": "Propriété intellectuelle",
+        "downloads": "Téléchargements",
+        "footer": "Pied de page",
+        "updated": "Dernière mise à jour :",
+        "entity": "Développeur et partie responsable :"
+      }
+    }
+  },
+  "de": {
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "eyebrow": "DATENSCHUTZ",
+      "sections": [
+        {
+          "heading": "1. Art der Anwendungen",
+          "body": "Klencod IDE ist eine Entwicklungsumgebung, mit der Nutzer Softwareprojekte erstellen, bearbeiten, verwalten und erstellen können. Klencod Engine ist eine separate Build-Engine, mit der unterstützte lokale Build-Vorgänge ausgeführt werden.\n\nKlencod betreibt keinen eigenen Server zur Verarbeitung oder zentralen Speicherung der Daten oder Projekte von Nutzern. Die Anwendungen können mit externen Diensten kommunizieren, wenn eine Funktion dies erfordert, darunter GitHub, der vom Nutzer ausgewählte KI-Dienstanbieter und Repositories für Softwareabhängigkeiten."
+        },
+        {
+          "heading": "2. Erforderliche Berechtigungen",
+          "body": "Die Anwendungen fordern Android-Berechtigungen an, die für den Betrieb ihrer Funktionen erforderlich sind. Die Berechtigungen können je nach Android-Version und den verwendeten Funktionen variieren.\n\nDazu können der Zugriff auf Dateien und Speicher, Internet und Netzwerkstatus, Benachrichtigungen, Vordergrunddienste, die Installation von Anwendungspaketen sowie weitere Systemberechtigungen gehören, die für bestimmte Funktionen erforderlich sind.\n\nDiese Berechtigungen werden verwendet, um die Funktionen der Anwendungen bereitzustellen. Sie werden nicht zum Zweck der Erhebung personenbezogener Daten oder der Anzeige von Werbung angefordert."
+        },
+        {
+          "heading": "3. Dateien und Projekte",
+          "body": "Bei der Verwendung von Bearbeitungs- und lokalen Build-Funktionen werden Projektdateien lokal auf dem Gerät des Nutzers verarbeitet.\n\nDie Anwendungen können temporäre Dateien, angeforderte Dateien, Protokolle und Build-Ausgaben an Speicherorten erstellen, die für die Ausführung von Build-Vorgängen verwendet werden. Einige dieser Dateien können so lange bestehen bleiben, bis der Nutzer sie löscht oder eine verfügbare Bereinigungsfunktion sie entfernt.\n\nNutzer sind dafür verantwortlich, ihre Dateien und Projekte zu verwalten, Sicherungskopien aufzubewahren und alle Dateien zu überprüfen, die sie an externe Dienste weitergeben oder hochladen möchten."
+        },
+        {
+          "heading": "4. GitHub-Integration und Cloud-Builds",
+          "body": "Klencod IDE ist in GitHub integriert, um auf Repositories zuzugreifen und Cloud-Builds über GitHub Actions auszuführen.\n\nBei der Nutzung dieser Funktionen erfolgt die Autorisierung über GitHub. Die Anwendung kann die GitHub-Berechtigungen anfordern, die für den Zugriff auf Repositories und GitHub Actions-Workflows sowie für die Ausführung von Build-Vorgängen erforderlich sind. Projektdateien können in das vom Nutzer ausgewählte GitHub-Repository hochgeladen werden, und Build-Protokolle und Artefakte können von GitHub abgerufen werden.\n\nDateien, die in ein öffentliches Repository hochgeladen werden, können gemäß den Sichtbarkeitseinstellungen des GitHub-Repositories öffentlich sichtbar sein. GitHub-Zugriffstoken werden in der Anwendung mithilfe von Android-Verschlüsselungsmechanismen gespeichert, darunter Android Keystore.\n\nDaten und Dateien, die von GitHub verarbeitet werden, unterliegen den eigenen Bedingungen und Richtlinien von GitHub."
+        },
+        {
+          "heading": "5. Dienste künstlicher Intelligenz",
+          "body": "Die Anwendung ermöglicht es Nutzern, eine Verbindung zu einem KI-Anbieter zu konfigurieren, der mit der von der Anwendung unterstützten allgemeinen API kompatibel ist. Der Nutzer gibt die Base URL des Dienstes, das Modell und den API-Schlüssel an.\n\nBei der Nutzung des KI-Assistenten können die zur Erfüllung der Anfrage erforderlichen Informationen an den vom Nutzer ausgewählten Anbieter gesendet werden. Dazu können die Nachricht und Anweisungen des Nutzers, der Gesprächskontext, Projektinformationen, Dateiinhalte und vom Nutzer ausgewählte Anhänge gehören.\n\nEinige Anfragen können Inhalte von Projektdateien enthalten, damit dem Assistenten relevanter Kontext zur Verfügung steht. Die Verarbeitung der übermittelten Informationen richtet sich nach der Datenschutzrichtlinie und den Nutzungsbedingungen des vom Nutzer ausgewählten KI-Anbieters.\n\nDer API-Schlüssel wird lokal mithilfe von Android-Verschlüsselungsmechanismen gespeichert."
+        },
+        {
+          "heading": "6. Lokale Builds und Downloads von Abhängigkeiten",
+          "body": "Für lokale Builds wird Klencod Engine verwendet. Dabei kann es erforderlich sein, Tools, Bibliotheken oder Softwareabhängigkeiten von externen Repositories wie Google Maven, Maven Central und JitPack herunterzuladen.\n\nDaher kann während der Vorbereitung der Build-Umgebung oder bei bestimmten lokalen Build-Vorgängen eine Internetverbindung erforderlich sein. Downloads und externe Dienste unterliegen den Richtlinien ihrer jeweiligen Anbieter."
+        },
+        {
+          "heading": "7. Signaturschlüssel und zugehörige Daten",
+          "body": "Die Anwendungen bieten Funktionen zur Verwaltung von Anwendungssignaturschlüsseln und zu deren Verwendung bei Builds.\n\nDaten zu Signaturschlüsseln werden mithilfe von Android-Sicherheits- und Verschlüsselungsmechanismen gespeichert, darunter Android Keystore. Bei einem lokalen Build können verschlüsselte Signaturdaten an Klencod Engine übertragen werden, um den Build-Vorgang abzuschließen.\n\nNutzer sind dafür verantwortlich, ihre Signaturschlüssel und Passwörter zu schützen und sichere Sicherungskopien aufzubewahren."
+        },
+        {
+          "heading": "8. Werbung und Tracking",
+          "body": "Klencod IDE und Klencod Engine sind werbefrei. Die Anwendungen zeigen keine In-App-Werbung an."
+        },
+        {
+          "heading": "9. Weitergabe und Verkauf von Daten",
+          "body": "Klencod betreibt keinen eigenen Server, um Projekte von Nutzern zentral zu erheben oder zu speichern.\n\nKlencod verkauft keine personenbezogenen Daten von Nutzern. Informationen können an externe Dienste übermittelt werden, wenn Nutzer Funktionen verwenden, für die diese Dienste erforderlich sind, beispielsweise GitHub, ein KI-Anbieter oder Repositories für Softwareabhängigkeiten. Solche Informationen werden gemäß den Richtlinien der jeweiligen Drittanbieterdienste verarbeitet."
+        },
+        {
+          "heading": "10. Informationssicherheit",
+          "body": "Die Anwendungen verwenden Android-Sicherheits- und Verschlüsselungsmechanismen, um bestimmte lokal gespeicherte sensible Informationen zu schützen, darunter Zugriffstoken, API-Schlüssel und Daten zu Signaturschlüsseln.\n\nKeine Speicherungs- oder Übertragungsmethode kann als vollständig sicher garantiert werden. Nutzer sollten ihre Geräte schützen und es vermeiden, Zugangsdaten oder Passwörter an nicht vertrauenswürdige Personen weiterzugeben."
+        },
+        {
+          "heading": "11. Verantwortung der Nutzer",
+          "body": "Nutzer sind für die Daten, Dateien und Projekte verantwortlich, die sie mithilfe der Anwendungen erstellen, öffnen, ändern, hochladen oder erstellen.\n\nNutzer sind außerdem dafür verantwortlich, die Berechtigungen zu prüfen, die sie externen Diensten erteilen, sowie die Informationen, die sie an diese Dienste senden möchten."
+        },
+        {
+          "heading": "12. Änderungen dieser Richtlinie",
+          "body": "Diese Datenschutzerklärung kann aktualisiert werden, wenn sich Anwendungsfunktionen ändern, neue Funktionen eingeführt werden oder rechtliche Anforderungen eine Aktualisierung erforderlich machen.\n\nAktualisierte Fassungen werden über die offiziellen Kanäle von Klencod veröffentlicht."
+        },
+        {
+          "heading": "13. Kontakt",
+          "body": "Bei Fragen zu dieser Datenschutzerklärung oder zur Verarbeitung von Informationen können sich Nutzer über die offiziellen Kommunikationskanäle von Klencod an Klencod wenden."
+        }
+      ],
+      "nav": {
+        "privacy": "Datenschutz",
+        "terms": "Nutzungsbedingungen",
+        "home": "Startseite",
+        "ide": "Klencod IDE",
+        "engine": "Klencod Engine",
+        "releases": "Versionen",
+        "ownership": "Rechteinhaberschaft",
+        "downloads": "Downloads",
+        "footer": "Rechtliches",
+        "updated": "Zuletzt aktualisiert:",
+        "entity": "Entwickler und verantwortliche Stelle:"
+      }
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "eyebrow": "Rechtliches",
+      "sections": [
+        {
+          "heading": "1. Anwendungsbereich der Anwendungen",
+          "body": "Klencod IDE ist eine Entwicklungsumgebung, mit der Nutzer Softwareprojekte erstellen, bearbeiten, verwalten und erstellen können. Klencod Engine ist eine separate Build-Engine, die zur Durchführung unterstützter lokaler Build-Vorgänge verwendet wird.\n\nDiese Tools dienen der Unterstützung von Nutzern bei der Softwareentwicklung. Ihre Verfügbarkeit bedeutet nicht, dass Klencod Verantwortung für von Nutzern erstellte Projekte oder Anwendungen übernimmt."
+        },
+        {
+          "heading": "2. Zulässige Nutzung",
+          "body": "Nutzer dürfen die Anwendungen zur Entwicklung, Bearbeitung, Erstellung, Prüfung und Verwaltung von Softwareprojekten verwenden, sofern sie die geltenden Gesetze einhalten und die Rechte des geistigen Eigentums sowie die sonstigen Rechte anderer achten.\n\nDie Anwendungen dürfen nicht für rechtswidrige, schädliche oder betrügerische Aktivitäten oder zur Erstellung, Änderung oder Verbreitung von Software verwendet werden, die anderen schaden oder deren Rechte verletzen soll."
+        },
+        {
+          "heading": "3. Verantwortung der Nutzer für Projekte und Anwendungen",
+          "body": "Nutzer sind uneingeschränkt verantwortlich für die Projekte, Dateien, Software und Anwendungen, die sie mithilfe der Anwendungen erstellen, öffnen, ändern, erstellen lassen, signieren oder verbreiten.\n\nDiese Verantwortung umfasst unter anderem:\n<ul><li>Die Inhalte von Projekten, Dateien und Software.</li><li>Das Vorliegen der für die Nutzung von Code, Bibliotheken und Ressourcen erforderlichen Rechte und Lizenzen.</li><li>Die Achtung von Rechten des geistigen Eigentums, Markenrechten und Urheberrechten.</li><li>Die Sicherheit der von ihnen erstellten oder verbreiteten Anwendungen.</li><li>Den Schutz der Daten und der Privatsphäre der Endnutzer ihrer Anwendungen.</li><li>Die Einhaltung geltender Gesetze und Vorschriften.</li><li>Die Prüfung von Anwendungen vor ihrer Veröffentlichung oder Verbreitung.</li><li>Das Einholen erforderlicher Genehmigungen und Einwilligungen.</li></ul>\nKlencod ist nicht verantwortlich für von Nutzern erstellte, hinzugefügte oder verbreitete Inhalte oder für den Missbrauch der Tools oder der daraus hervorgehenden Ergebnisse."
+        },
+        {
+          "heading": "4. Signaturschlüssel und erstellte Anwendungen",
+          "body": "Die Anwendungen bieten Funktionen zum Erstellen von Anwendungen und zu deren Signierung mit vom Nutzer bereitgestellten Signaturschlüsseln.\n\nNutzer sind dafür verantwortlich, zur Verwendung ihrer Signaturschlüssel berechtigt zu sein, Schlüsseldateien und Passwörter zu schützen, Signaturzugangsdaten nicht an nicht vertrauenswürdige Parteien weiterzugeben, erstellte Anwendungen vor ihrer Installation oder Verbreitung zu überprüfen und sichere Sicherungskopien aufzubewahren.\n\nSoweit gesetzlich zulässig, ist Klencod nicht verantwortlich für verlorene, offengelegte oder missbräuchlich verwendete Signaturschlüssel oder für Probleme, die dadurch entstehen, dass ein Nutzer den Zugriff darauf verliert."
+        },
+        {
+          "heading": "5. GitHub-Dienste und Cloud-Builds",
+          "body": "Klencod IDE kann GitHub-Dienste nutzen, um Cloud-Builds über Repositorys und GitHub Actions durchzuführen.\n\nNutzer sind für das von ihnen verbundene GitHub-Konto, die von ihnen erteilten Berechtigungen, die von ihnen ausgewählten Repositorys, die von ihnen hochgeladenen Dateien, die Sichtbarkeitseinstellungen der Repositorys und die Einhaltung der Nutzungsbedingungen und Richtlinien von GitHub verantwortlich.\n\nFür Cloud-Builds müssen Projektdateien möglicherweise in das ausgewählte GitHub-Repository hochgeladen werden. Nutzer müssen sicherstellen, dass sie berechtigt sind, diese Dateien hochzuladen und weiterzugeben.\n\nGitHub ist ein unabhängiger Drittanbieterdienst, für den dessen eigene Nutzungsbedingungen und Richtlinien gelten."
+        },
+        {
+          "heading": "6. Dienste künstlicher Intelligenz",
+          "body": "Die Anwendung kann Nutzern ermöglichen, sich mithilfe einer Dienstadresse, eines API-Schlüssels und eines vom Nutzer ausgewählten Modells mit einem externen KI-Anbieter zu verbinden.\n\nNutzer sind dafür verantwortlich, den Anbieter auszuwählen und dessen Nutzungsbedingungen und Datenschutzerklärung zu prüfen. Die Anwendung kann Projektdaten, Dateiinhalte, Unterhaltungen oder Anhänge übermitteln, die zur Erfüllung einer Nutzeranfrage erforderlich sind.\n\nNutzer dürfen keine vertraulichen Informationen oder personenbezogenen Daten übermitteln, zu deren Weitergabe sie nicht berechtigt sind. Von KI generierte Ergebnisse sollten vor ihrer Verwendung geprüft und verifiziert werden."
+        },
+        {
+          "heading": "7. Bibliotheken und Tools von Drittanbietern",
+          "body": "Für die Erstellung von Projekten können Bibliotheken, Tools oder Softwareabhängigkeiten erforderlich sein, die von Dritten bereitgestellt und aus externen Repositorys heruntergeladen werden.\n\nFür diese Komponenten gelten deren eigene Lizenzen und Nutzungsbedingungen. Nutzer sind dafür verantwortlich, sicherzustellen, dass ihre Nutzung und Verbreitung diesen Lizenzen entspricht.\n\nDie Bereitstellung einer Bibliothek oder eines Tools über eine Anwendung bedeutet nicht, dass Klencod Eigentümer davon ist oder eine zusätzliche Lizenz dafür erteilt."
+        },
+        {
+          "heading": "8. Geistiges Eigentum",
+          "body": "Die Rechte des geistigen Eigentums an den Klencod-Anwendungen, der Marke, den Designs und den Originalkomponenten stehen den jeweiligen Rechteinhabern zu.\n\nDiese Nutzungsbedingungen übertragen den Nutzern kein Eigentum an den Anwendungen, der Marke oder den originalen Klencod-Komponenten.\n\nKlencod erhebt keinen Anspruch auf Eigentum an Projekten, Code oder Dateien, die Nutzer unabhängig erstellt oder ihren Projekten hinzugefügt haben, vorbehaltlich der Rechte Dritter und der für diese Materialien geltenden Lizenzen."
+        },
+        {
+          "heading": "9. Verfügbarkeit und Aktualisierungen",
+          "body": "Die Anwendungen können aktualisiert und Funktionen geändert, hinzugefügt oder eingestellt werden.\n\nKlencod ist bestrebt, die Stabilität und Funktionalität der Anwendungen zu verbessern, garantiert jedoch nicht, dass alle Funktionen auf allen Geräten, Android-Versionen oder in allen Projekten fehler- oder unterbrechungsfrei funktionieren.\n\nDie Ergebnisse können je nach Gerät, Build-Umgebung, Tool-Versionen und verwendeten Abhängigkeiten variieren."
+        },
+        {
+          "heading": "10. Haftungsbeschränkung",
+          "body": "Die Anwendungen werden als Tools zur Unterstützung der Softwareentwicklung und der Erstellung von Projekt-Builds bereitgestellt.\n\nSoweit nach geltendem Recht zulässig, ist Klencod nicht verantwortlich für Schäden, die sich aus dem Missbrauch der Anwendungen ergeben; aus von Nutzern erstellten oder verbreiteten Projekten oder Anwendungen; aus Fehlern im Nutzercode oder in Bibliotheken von Drittanbietern; aus dem Verlust von Dateien, Daten oder Signaturschlüsseln; aus GitHub-Einstellungen oder externen Diensten; aus Ergebnissen oder Fehlern von KI-Diensten; aus Unterbrechungen oder Richtlinienänderungen, die externe Dienste betreffen; oder aus der Inkompatibilität zwischen einer Build-Umgebung und dem Gerät oder Projekt eines Nutzers.\n\nNichts in diesen Nutzungsbedingungen schließt eine Haftung aus oder beschränkt sie, soweit sie gesetzlich nicht ausgeschlossen oder beschränkt werden darf."
+        },
+        {
+          "heading": "11. Unzulässiger Missbrauch",
+          "body": "Nutzer dürfen die Anwendungen nicht dazu verwenden, Software zu erstellen, zu ändern, zu erstellen oder zu verbreiten, die für Betrug, unbefugten Zugriff, Datendiebstahl, Ausspähung, die Verbreitung von Schadsoftware, die Verletzung der Rechte anderer oder Verstöße gegen geltende Gesetze eingesetzt wird.\n\nNutzer sind allein verantwortlich für jede rechtswidrige oder schädliche Nutzung der Anwendungen durch sie."
+        },
+        {
+          "heading": "12. Datenschutz",
+          "body": "Der Umgang mit Informationen im Zusammenhang mit den Anwendungen wird in der Datenschutzerklärung von Klencod beschrieben.\n\nNutzer sollten die Datenschutzerklärung lesen, um zu erfahren, welche Informationen bei der Nutzung von Funktionen wie Cloud-Builds und dem KI-Assistenten an externe Dienste übermittelt werden können."
+        },
+        {
+          "heading": "13. Änderungen dieser Nutzungsbedingungen",
+          "body": "Diese Nutzungsbedingungen können aktualisiert werden, wenn die Anwendungen weiterentwickelt, neue Funktionen eingeführt oder Aktualisierungen zur Erfüllung gesetzlicher Anforderungen erforderlich werden.\n\nAktualisierte Fassungen werden über die offiziellen Kanäle von Klencod veröffentlicht."
+        },
+        {
+          "heading": "14. Beendigung der Nutzung",
+          "body": "Nutzer können die Anwendungen jederzeit nicht mehr verwenden und sie über den Prozess zur Entfernung von Anwendungen des Android-Systems deinstallieren.\n\nDurch die Deinstallation der Anwendungen werden Dateien, Projekte oder Daten, die zuvor an anderen Speicherorten gespeichert oder auf externe Dienste hochgeladen wurden, nicht zwangsläufig gelöscht. Nutzer sind für die Verwaltung dieser Dateien und Daten verantwortlich."
+        },
+        {
+          "heading": "15. Anwendbares Recht",
+          "body": "Diese Nutzungsbedingungen werden nach Maßgabe der anwendbaren Gesetze ausgelegt und angewendet; zwingende Verbraucherschutzvorschriften und sonstige zwingende Rechtsvorschriften, die für den Nutzer gelten, bleiben dabei unberührt."
+        },
+        {
+          "heading": "16. Kontakt",
+          "body": "Bei Fragen zu diesen Nutzungsbedingungen können sich Nutzer über die offiziellen Kommunikationskanäle an Klencod wenden."
+        }
+      ],
+      "nav": {
+        "privacy": "Datenschutz",
+        "terms": "Nutzungsbedingungen",
+        "home": "Startseite",
+        "ide": "Klencod IDE",
+        "engine": "Klencod Engine",
+        "releases": "Veröffentlichungen",
+        "ownership": "Rechteinhaberschaft",
+        "downloads": "Downloads",
+        "footer": "Fußzeile",
+        "updated": "Zuletzt aktualisiert:",
+        "entity": "Entwickler und verantwortliche Stelle:"
+      }
+    }
+  }
+}

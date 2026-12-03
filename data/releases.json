@@ -1,0 +1,26 @@
+{
+  "products": {
+    "ide": {
+      "name": "Klencod IDE",
+      "version": "2.2.91",
+      "build": "8",
+      "channel": "Stable",
+      "repository": "https://github.com/Klencod/Klencod-IDE",
+      "releasePage": "https://github.com/Klencod/Klencod-IDE/releases/tag/v2.2.91",
+      "download": "https://github.com/Klencod/Klencod-IDE/releases/download/v2.2.91/Klencod.IDE.2.2.91.apk",
+      "fileName": "Klencod.IDE.2.2.91.apk",
+      "size": "37.7 MB"
+    },
+    "engine": {
+      "name": "Klencod Build Engine",
+      "version": "0.9.52",
+      "build": "62",
+      "channel": "Beta",
+      "repository": "https://github.com/Klencod/Klencod-Build-Engine",
+      "releasePage": "https://github.com/Klencod/Klencod-Build-Engine/releases/tag/v0.9.52",
+      "download": "https://github.com/Klencod/Klencod-Build-Engine/releases/download/v0.9.52/Klencod.Engine.0.9.52.apk",
+      "fileName": "Klencod.Engine.0.9.52.apk",
+      "size": "36.7 MB"
+    }
+  }
+}

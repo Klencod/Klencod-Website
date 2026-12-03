@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" translate="no" class="notranslate"><head><meta charset="utf-8"><meta name="google" content="notranslate"><meta name="googlebot" content="notranslate"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f1f0e9"><title>Releases & Changelog — Klencod</title><link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/css/styles.css"></head>
+<body><header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">K</span><span>KLENCOD</span></a><span class="header-note"><i></i> OFFICIAL PROJECT DOCUMENTATION</span><nav class="main-nav"><a href="index.html">HOME</a><a href="index.html#ide">IDE</a><a href="index.html#engine">BUILD ENGINE</a><a href="changelog.html">RELEASE NOTES</a><a href="ownership-ide.html">OWNERSHIP</a><a href="privacy.html">PRIVACY</a><a href="terms.html">TERMS</a><a href="index.html#downloads">DOWNLOADS</a></nav><label class="language-control"><span class="language-label">LANG</span><select class="language-picker" aria-label="Select language"><option value="en">English</option><option value="ar">العربية</option><option value="es">Español</option><option value="pt">Português</option><option value="zh">简体中文</option><option value="hi">हिन्दी</option><option value="fr">Français</option><option value="de">Deutsch</option></select></label><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button></header><main class="doc-main"><div class="doc-topline"><span>05 / RELEASE HISTORY</span><span>KLENCOD / DOCUMENTATION</span></div><div class="doc-heading"><p class="eyebrow">OFFICIAL DOCUMENT</p><h1>Releases & Changelog</h1><p class="doc-source">Source: <a href="https://github.com/Klencod/Klencod-IDE/blob/main/Changelog.md" target="_blank" rel="noopener">Original GitHub file ↗</a></p></div><article class="doc-content"><p>Klencod IDE - Changelog</p>
+<p>This file documents the releases, updates, improvements, and testing performed on Klencod IDE.</p>
+<h2>Version 2.2.91</h2>
+<p>Build Number: 8</p>
+<ol class="doc-list"><li>Code Editor</li></ol>
+<ul class="doc-list"><li>Improved code editor performance and typing experience.</li><li>Support for smoothly editing large source files containing up to 100,000 lines, without freezing or noticeable lag, as verified through testing.</li><li>Fixed issues and errors that occurred during typing and text editing.</li><li>Support for continuing to edit projects without an internet connection.</li><li>Improved the overall editing experience and handling of source files.</li></ul>
+<ol class="doc-list"><li>Project and File Management</li></ol>
+<ul class="doc-list"><li>Improved file and folder management within projects.</li><li>Support for creating, renaming, and importing files and folders.</li><li>Support for selecting and managing multiple files.</li><li>Import projects from ZIP archives.</li><li>Improved handling of large projects.</li><li>Export complete projects as ZIP archives to a location selected by the user.</li><li>View images, videos, and audio files, with the option to open unsupported files using external applications.</li></ul>
+<ol class="doc-list"><li>Local and Cloud Builds</li></ol>
+<ul class="doc-list"><li>Integration with Klencod Build Engine for local build operations.</li><li>Local Android project build support using Java and Kotlin.</li><li>Cloud builds through GitHub Actions.</li><li>Cloud build support for Flutter, Java, Kotlin, and React Native projects.</li><li>Real-time build stage and progress monitoring.</li><li>Background build monitoring.</li><li>Ability to cancel build operations and monitor ongoing builds.</li><li>Download generated APK files and add them to the built-app library.</li></ul>
+<ol class="doc-list"><li>GitHub and Git Management</li></ol>
+<ul class="doc-list"><li>Sign in to GitHub and manage multiple accounts.</li><li>Create repositories and link them to projects.</li><li>Publish projects and trigger cloud builds.</li><li>Manage local Git changes.</li><li>View file status and create commits.</li><li>Push changes to GitHub and pull updates from repositories.</li><li>Git LFS support for large files.</li></ul>
+<ol class="doc-list"><li>Built-App Library</li></ol>
+<ul class="doc-list"><li>Keep access to previously built applications.</li><li>Export APK files to a folder selected by the user.</li><li>Access previously built applications without rebuilding them.</li></ul>
+<ol class="doc-list"><li>Build Logs and Logcat</li></ol>
+<ul class="doc-list"><li>Improved build log monitoring interface.</li><li>Clear display of build stages, errors, warnings, and results using distinct colors.</li><li>Search and filter build logs.</li><li>Navigate to the relevant source-code location when error details are available.</li><li>Copy logs and export them as text files.</li><li>Monitor application runtime logs using Logcat.</li><li>Filter Logcat messages by errors, warnings, and informational messages.</li><li>Retain complete logs and export them when needed.</li></ul>
+<ol class="doc-list"><li>Signing Key Management</li></ol>
+<ul class="doc-list"><li>Import and manage Android signing keys.</li><li>Store multiple signing keys and select a default key.</li><li>Use the same personal signing identity for both Debug and Release builds, allowing application updates without uninstalling the existing version when the signatures match.</li></ul>
+<ol class="doc-list"><li>General Improvements</li></ol>
+<ul class="doc-list"><li>Improved interface design and overall user experience.</li><li>Better interaction with the file tree, code editor, and log panel.</li><li>Improved process stability and background monitoring.</li><li>Better handling of large projects and APK files.</li><li>Improved error messages, loading indicators, and progress reporting.</li></ul>
+<hr class="doc-rule">
+<h2>Performance and Reliability Testing</h2>
+<p>A series of practical tests were performed on Klencod IDE, Git operations, and local builds. These tests included:</p>
+<h3>Git and Large Project Upload Tests</h3>
+<ul class="doc-list"><li>Successfully tested uploading a project containing up to 5,000 files without failure.</li><li>Successfully tested uploading a project containing a single 150 MB file.</li><li>Successfully tested uploading a project containing multiple files, including 3 files of 110 MB each.</li></ul>
+<h3>Project and Local Build Testing</h3>
+<ul class="doc-list"><li>Tested dozens of diverse projects with different sizes and configurations.</li><li>Successfully completed uploads for the projects included in the tests.</li><li>Successfully completed local builds for the projects included in the tests.</li><li>Tested handling multi-file projects and large projects.</li></ul>
+<p>These results demonstrate the application's and build engine's ability to handle large and diverse projects within the tested environment, while performance, stability, and compatibility improvements remain ongoing.</p>
+<hr class="doc-rule">
+<h3>Supported Architectures</h3>
+<p>Klencod Build Engine currently supports:</p>
+<ul class="doc-list"><li>ARM64 ("arm64-v8a")</li><li>ARM32 ("armeabi-v7a")</li></ul>
+<p>Other architectures, including x86 and x86_64, are not currently supported.</p>
+<h3>Note About Klencod Build Engine</h3>
+<p>Klencod Build Engine is currently in Beta.</p>
+<p>Although the engine has undergone extensive testing and improvements, some build operations may fail or encounter issues during execution.</p>
+<p>Further work is ongoing to improve stability, compatibility, and resolve issues in future releases.</p>
+<hr class="doc-rule">
+<p>Platform: Android</p>
+<p>Application: Klencod IDE</p></article></main><footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">K</span><span>KLENCOD</span></a><p>Independent Android development tools.</p><div><a href="privacy.html">PRIVACY</a><a href="terms.html">TERMS</a><a href="https://github.com/Klencod" target="_blank" rel="noopener">GITHUB ↗</a><span>© KLENCOD</span></div></footer><script src="assets/js/main.js"></script><script src="assets/js/i18n.js"></script></body></html>

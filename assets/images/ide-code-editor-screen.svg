@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280" role="img" aria-labelledby="title desc">
+<title id="title">Klencod IDE — Code Editor</title>
+<desc id="desc">Vector illustration of the Klencod IDE code editor showing Java source code, line numbers above 237,000, editor tabs, and a compact toolbar. The dark editor surface is retained with restrained green accents matching the website identity.</desc>
+<defs>
+  <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#12171b"/><stop offset="1" stop-color="#0d1114"/></linearGradient>
+  <linearGradient id="toolbar" x2="0" y2="1"><stop stop-color="#202a31"/><stop offset="1" stop-color="#182127"/></linearGradient>
+  <clipPath id="codeClip"><rect x="0" y="156" width="720" height="1058"/></clipPath>
+</defs>
+<rect width="720" height="1280" rx="30" fill="#0c1013"/>
+<!-- editor toolbar -->
+<rect x="0" y="0" width="720" height="105" fill="url(#toolbar)"/>
+<rect x="0" y="105" width="720" height="51" fill="#141b20"/>
+<path d="M0 105H720" stroke="#303b40" stroke-width="1.5"/>
+<g transform="translate(360,-8) scale(0.80) translate(-360,0)" fill="none" stroke="#d8e0df" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round">
+  <!-- More -->
+  <circle cx="48" cy="76" r="3.2" fill="#d8e0df" stroke="none"/>
+  <circle cx="74" cy="76" r="3.2" fill="#d8e0df" stroke="none"/>
+  <circle cx="100" cy="76" r="3.2" fill="#d8e0df" stroke="none"/>
+  <!-- Run -->
+  <path d="M150 55 L176 76 L150 97 Z" fill="#d8e0df" stroke="none"/>
+  <!-- Save -->
+  <path d="M222 49 H250 L262 61 V103 H222 Z"/>
+  <path d="M231 49 V66 H251 V49 M231 103 V80 H253 V103"/>
+  <path d="M237 55 H245"/>
+  <!-- Undo -->
+  <path d="M320 66 C310 55 293 58 288 72"/>
+  <path d="M288 72 L289 58 M288 72 L302 69"/>
+  <!-- Redo -->
+  <path d="M345 66 C355 55 372 58 377 72"/>
+  <path d="M377 72 L376 58 M377 72 L363 69"/>
+  <!-- Search -->
+  <circle cx="444" cy="69" r="17"/>
+  <path d="M457 82 L470 95"/>
+  <!-- Split editor -->
+  <rect x="640" y="43" width="42" height="55" rx="4"/>
+  <path d="M661 44 V97"/>
+</g>
+<!-- active tab -->
+<rect x="424" y="111" width="270" height="44" rx="9" fill="#25323a"/>
+<circle cx="444" cy="133" r="5" fill="#83a991"/>
+<text x="462" y="140" fill="#e1e8e5" font-family="Arial,sans-serif" font-size="19">MainActivity.java</text>
+<path d="M666 127l11 11m0-11l-11 11" stroke="#dce3e0" stroke-width="2.5" stroke-linecap="round"/>
+<!-- code area -->
+<rect x="0" y="156" width="720" height="1058" fill="url(#screen)"/>
+<g clip-path="url(#codeClip)" font-family="monospace">
+  <!-- gutter and indent guides -->
+  <rect x="0" y="156" width="90" height="1058" fill="#101519"/>
+  <path d="M110 156V1214M132 156V1214M154 156V1214M176 156V1214M198 156V1214M220 156V1214M242 156V1214M264 156V1214" stroke="#303a40" stroke-width="2"/>
+  <g fill="#77838a" font-size="16" text-anchor="end">
+    <text x="80" y="192">237067</text><text x="80" y="220">237068</text><text x="80" y="248">237069</text>
+    <text x="80" y="276">237070</text><text x="80" y="304">237071</text><text x="80" y="332">237072</text>
+    <text x="80" y="360">237073</text><text x="80" y="388">237074</text><text x="80" y="416">237075</text>
+    <text x="80" y="444">237076</text><text x="80" y="472">237077</text><text x="80" y="500">237078</text>
+    <text x="80" y="528">237079</text><text x="80" y="556">237080</text><text x="80" y="584">237081</text>
+    <text x="80" y="612">237082</text><text x="80" y="640">237083</text><text x="80" y="668">237084</text>
+    <text x="80" y="696">237085</text><text x="80" y="724">237086</text><text x="80" y="752">237087</text>
+    <text x="80" y="780">237088</text><text x="80" y="808">237089</text><text x="80" y="836">237090</text>
+    <text x="80" y="864">237091</text><text x="80" y="892">237092</text><text x="80" y="920">237093</text>
+    <text x="80" y="948">237094</text><text x="80" y="976">237095</text><text x="80" y="1004">237096</text>
+    <text x="80" y="1032">237097</text><text x="80" y="1060">237098</text><text x="80" y="1088">237099</text>
+    <text x="80" y="1116">237100</text><text x="80" y="1144">237101</text><text x="80" y="1172">237102</text>
+  </g>
+  <!-- current line -->
+  <rect x="0" y="813" width="720" height="28" fill="#252e33" opacity=".8"/>
+  <g font-size="18" fill="#d7dddc">
+    <text x="286" y="192">invalidate();</text>
+    <text x="286" y="220">return true;</text>
+    <text x="286" y="276" fill="#c6d6c9">case MotionEvent.ACTION_MOVE:</text>
+    <text x="308" y="304">if (currentStroke != null) {</text>
+    <text x="330" y="332">currentStroke.addPoint(x, y);</text>
+    <text x="330" y="360">invalidate();</text>
+    <text x="308" y="388">}</text>
+    <text x="308" y="416">return true;</text>
+    <text x="286" y="472" fill="#c6d6c9">case MotionEvent.ACTION_UP:</text>
+    <text x="286" y="500" fill="#c6d6c9">case MotionEvent.ACTION_CANCEL:</text>
+    <text x="308" y="528">if (currentStroke != null) {</text>
+    <text x="330" y="556">strokes.add(currentStroke);</text>
+    <text x="330" y="584">currentStroke = null;</text>
+    <text x="330" y="612">invalidate();</text>
+    <text x="308" y="640">}</text>
+    <text x="308" y="668">return true;</text>
+    <text x="286" y="696">}</text>
+    <text x="286" y="724">return super.onTouchEvent(event);</text>
+    <text x="264" y="752">}</text>
+    <text x="242" y="780">}</text>
+    <text x="154" y="836" fill="#a4b9a9">// Stroke -----------------------------------</text>
+    <text x="154" y="864" fill="#c6d6c9">private static class Stroke {</text>
+    <text x="198" y="920">private final Paint paint;</text>
+    <text x="198" y="948">private final Path path;</text>
+    <text x="198" y="1004" fill="#c6d6c9">public Stroke(int color, float strokeWidth) {</text>
+    <text x="220" y="1032">paint = new Paint(Paint.ANTI_ALIAS_FLAG);</text>
+    <text x="220" y="1060">paint.setColor(color);</text>
+    <text x="220" y="1088">paint.setStyle(Paint.Style.STROKE);</text>
+    <text x="220" y="1116">paint.setStrokeWidth(strokeWidth);</text>
+    <text x="220" y="1144">paint.setStrokeCap(Paint.Cap.ROUND);</text>
+    <text x="220" y="1172">paint.setStrokeJoin(Paint.Join.ROUND);</text>
+  </g>
+  <!-- scrollbar -->
+  <rect x="90" y="1196" width="575" height="8" rx="4" fill="#333d42"/>
+  <rect x="90" y="1196" width="402" height="8" rx="4" fill="#82978a"/>
+</g>
+<!-- bottom system gesture strip -->
+<rect x="0" y="1214" width="720" height="66" fill="#1a242b"/>
+<rect x="325" y="1240" width="70" height="8" rx="4" fill="#87949a"/>
+</svg>

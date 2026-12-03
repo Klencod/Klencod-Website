@@ -1,0 +1,42 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="300" height="475" viewBox="60 45 300 475" fill="none"><ns0:title>Klencod IDE build log phone</ns0:title><ns0:desc>Portrait phone illustration showing the Klencod IDE build log interface.</ns0:desc><ns0:g transform="translate(75 55)">
+<ns0:rect width="270" height="450" rx="34" fill="#172022" />
+<ns0:rect x="7" y="7" width="256" height="436" rx="28" fill="#0E1517" stroke="#52645C" />
+<ns0:rect x="105" y="14" width="60" height="5" rx="2.5" fill="#34413D" />
+<ns0:text x="22" y="47" fill="#AEB8B1" font-family="monospace" font-size="8" letter-spacing="1">KLENCOD IDE</ns0:text>
+<ns0:text x="247" y="47" text-anchor="end" fill="#8D9A92" font-family="monospace" font-size="7">BUILD SESSION</ns0:text>
+<ns0:path d="M18 59H252" stroke="#34413D" />
+<ns0:text x="20" y="88" fill="#E5E8E2" font-family="Arial,sans-serif" font-size="14" font-weight="600">Build log</ns0:text>
+<ns0:rect x="190" y="72" width="58" height="22" rx="11" fill="#1D2B2C" stroke="#536D60" />
+<ns0:circle cx="201" cy="83" r="3" fill="#83A994" />
+<ns0:text x="210" y="87" fill="#B7C7BC" font-family="monospace" font-size="8">0:09</ns0:text>
+<ns0:rect x="19" y="103" width="68" height="23" rx="11.5" fill="#263234" stroke="#46534F" />
+<ns0:text x="53" y="118" text-anchor="middle" fill="#BFC8C1" font-family="Arial,sans-serif" font-size="8">ALL 207</ns0:text>
+<ns0:rect x="93" y="103" width="75" height="23" rx="11.5" fill="#302326" stroke="#624044" />
+<ns0:text x="130.5" y="118" text-anchor="middle" fill="#D18D8D" font-family="Arial,sans-serif" font-size="8">ERRORS 161</ns0:text>
+<ns0:rect x="174" y="103" width="74" height="23" rx="11.5" fill="#263234" stroke="#46534F" />
+<ns0:text x="211" y="118" text-anchor="middle" fill="#BFC8C1" font-family="Arial,sans-serif" font-size="8">WARNINGS 0</ns0:text>
+<ns0:rect x="19" y="138" width="229" height="29" rx="8" fill="#0A1012" stroke="#34413D" />
+<ns0:circle cx="32" cy="152" r="4" stroke="#82928A" stroke-width="1.2" />
+<ns0:path d="M35 155L39 159" stroke="#82928A" stroke-width="1.2" />
+<ns0:text x="46" y="156" fill="#77847D" font-family="Arial,sans-serif" font-size="8">Filter build output...</ns0:text>
+<ns0:rect x="19" y="180" width="229" height="242" rx="9" fill="#090F11" stroke="#394641" />
+<ns0:g font-family="monospace" font-size="7.5">
+<ns0:text x="29" y="203" fill="#B9C2BC">heapCommitted=8MB, heapFree=3MB</ns0:text>
+<ns0:text x="29" y="218" fill="#B9C2BC">heapMax=256MB, headroom=251MB</ns0:text>
+<ns0:text x="29" y="242" fill="#AEB9B1">Debug Log Bridge diagnostics:</ns0:text>
+<ns0:text x="29" y="257" fill="#AEB9B1">debug=true, tokenPresent=true</ns0:text>
+<ns0:text x="29" y="272" fill="#AEB9B1">sourcesAvailable=true, inject=true</ns0:text>
+<ns0:text x="29" y="296" fill="#8DB7A0">$ aapt2 compile main/res</ns0:text>
+<ns0:text x="29" y="311" fill="#D0D7D1">Build stage: Processing resources</ns0:text>
+<ns0:text x="29" y="335" fill="#8DB7A0">$ aapt2 link</ns0:text>
+<ns0:text x="29" y="350" fill="#D0D7D1">BuildConfig: generated</ns0:text>
+<ns0:text x="29" y="365" fill="#AEB9B1">Processing resources took 810 ms</ns0:text>
+<ns0:rect x="25" y="375" width="217" height="18" rx="3" fill="#1A2928" />
+<ns0:text x="29" y="388" fill="#8DB7A0">=== Compiling Java ===</ns0:text>
+<ns0:text x="29" y="407" fill="#D0D7D1">javac: compiling 5 file(s)</ns0:text>
+</ns0:g>
+<ns0:path d="M28 430H242" stroke="#35423D" />
+<ns0:rect x="112" y="436" width="46" height="3.5" rx="1.75" fill="#87958D" />
+</ns0:g>
+
+</ns0:svg>

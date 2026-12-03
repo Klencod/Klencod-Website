@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280" role="img" aria-labelledby="title desc">
+<title id="title">Klencod IDE — New Project Screen</title>
+<desc id="desc">A clean vector reconstruction of the supplied Klencod IDE home screen and new project dialog, recolored to match the website's muted green and warm neutral palette.</desc>
+<defs>
+  <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f4f3ed"/><stop offset="1" stop-color="#eae9e1"/></linearGradient>
+  <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#fbfaf5"/><stop offset="1" stop-color="#f0efe8"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#26352c" flood-opacity=".12"/></filter>
+</defs>
+<rect width="720" height="1280" rx="34" fill="url(#paper)"/>
+<!-- App home screen behind the dialog -->
+<text x="54" y="106" fill="#1b201c" font-family="Arial,sans-serif" font-size="46" font-weight="700">Klencod IDE</text>
+<rect x="52" y="148" width="194" height="78" rx="18" fill="#f7f6f0" stroke="#d8d9d0" stroke-width="2"/>
+<text x="149" y="196" text-anchor="middle" fill="#5b665e" font-family="Arial,sans-serif" font-size="22">Import Project</text>
+<rect x="260" y="148" width="176" height="78" rx="18" fill="#f7f6f0" stroke="#d8d9d0" stroke-width="2"/>
+<text x="348" y="196" text-anchor="middle" fill="#5b665e" font-family="Arial,sans-serif" font-size="22">Templates</text>
+<rect x="450" y="148" width="218" height="78" rx="18" fill="#597b69"/>
+<text x="559" y="196" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="24" font-weight="700">+ New</text>
+<text x="54" y="288" fill="#252b26" font-family="Arial,sans-serif" font-size="25" font-weight="700">Your Projects</text>
+<text x="54" y="326" fill="#858a80" font-family="Arial,sans-serif" font-size="20">0 projects</text>
+<!-- Dimmed background overlay -->
+<rect width="720" height="1280" fill="#18221c" opacity=".18"/>
+<!-- Dialog -->
+<rect x="28" y="370" width="664" height="720" rx="34" fill="url(#panel)" stroke="#cbd0c6" stroke-width="2.5" filter="url(#shadow)"/>
+<text x="642" y="440" text-anchor="end" fill="#202620" font-family="Arial,sans-serif" font-size="38" font-weight="700">New Project</text>
+<text x="642" y="482" text-anchor="end" fill="#747b71" font-family="Arial,sans-serif" font-size="21">Choose a development environment</text>
+<!-- Rows -->
+<g font-family="Arial,sans-serif">
+  <g transform="translate(48 520)">
+    <path d="M0 0H624" stroke="#d9dbd2" stroke-width="2"/>
+    <text x="65" y="62" fill="#202620" font-size="30" font-weight="700">Flutter</text>
+    <text x="65" y="100" fill="#737b71" font-size="20">Dart · Android &amp; iOS</text>
+    <path d="M22 64l12 12-12 12" fill="none" stroke="#597b69" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="538" y="24" width="72" height="72" rx="18" fill="#e4eee8"/>
+    <path d="M580 38l-27 27 13 13 27-27zM570 68l-13 13 13 13 13-13z" fill="#597b69"/>
+  </g>
+  <g transform="translate(48 650)">
+    <path d="M0 0H624" stroke="#d9dbd2" stroke-width="2"/>
+    <text x="65" y="62" fill="#202620" font-size="30" font-weight="700">Android (Java)</text>
+    <text x="65" y="100" fill="#737b71" font-size="20">Native Android · Java</text>
+    <path d="M22 64l12 12-12 12" fill="none" stroke="#597b69" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="538" y="24" width="72" height="72" rx="18" fill="#e4eee8"/>
+    <path d="M563 47h22v26h-22z" fill="none" stroke="#597b69" stroke-width="3" rx="3"/>
+    <path d="M568 42h12M568 78h12" stroke="#597b69" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(48 780)">
+    <path d="M0 0H624" stroke="#d9dbd2" stroke-width="2"/>
+    <text x="65" y="62" fill="#202620" font-size="30" font-weight="700">Android (Kotlin)</text>
+    <text x="65" y="100" fill="#737b71" font-size="20">Native Android · Kotlin</text>
+    <path d="M22 64l12 12-12 12" fill="none" stroke="#597b69" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="538" y="24" width="72" height="72" rx="18" fill="#e4eee8"/>
+    <path d="M558 44h31v31h-31z" fill="#597b69" opacity=".18"/>
+    <path d="M564 50l18 18M582 50l-18 18" stroke="#597b69" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(48 910)">
+    <path d="M0 0H624" stroke="#d9dbd2" stroke-width="2"/>
+    <text x="65" y="62" fill="#202620" font-size="30" font-weight="700">React Native</text>
+    <text x="65" y="100" fill="#737b71" font-size="20">TypeScript · Android &amp; iOS</text>
+    <path d="M22 64l12 12-12 12" fill="none" stroke="#597b69" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="538" y="24" width="72" height="72" rx="18" fill="#e4eee8"/>
+    <g fill="none" stroke="#597b69" stroke-width="2.5">
+      <ellipse cx="574" cy="60" rx="25" ry="10"/>
+      <ellipse cx="574" cy="60" rx="25" ry="10" transform="rotate(60 574 60)"/>
+      <ellipse cx="574" cy="60" rx="25" ry="10" transform="rotate(120 574 60)"/>
+      <circle cx="574" cy="60" r="3.5" fill="#597b69"/>
+    </g>
+  </g>
+</g>
+<!-- Cancel button -->
+<rect x="50" y="1030" width="132" height="64" rx="18" fill="#e5e8e1" stroke="#cbd0c6" stroke-width="2"/>
+<text x="116" y="1071" text-anchor="middle" fill="#4d5c51" font-family="Arial,sans-serif" font-size="22">Cancel</text>
+</svg>
