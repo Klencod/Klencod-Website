@@ -1,33 +1,96 @@
-# Klencod Official Website — Release Actions Update
+Klencod Official Website
 
-Responsive static website prototype based on the approved green hybrid direction.
+The official website of Klencod, bringing together its products, tools, projects, and official resources in one place.
 
-## What's included
-- Direct APK installation buttons for Klencod IDE and Klencod Build Engine.
-- Separate repository links for both products.
-- Release version, build number, channel, release page and APK URL maintained in `data/releases.json`.
-- The page includes fallback links and values, so the primary content remains readable if the JSON fetch is unavailable.
-- The Build Engine graphic spells out `KLENCOD`; it does not use the ambiguous `KC` abbreviation.
-- Muted green remains the only chromatic accent.
+The website serves as the central destination for discovering Klencod products, accessing downloads, exploring releases, and reading official documentation and policies.
 
-## Current release data
-- Klencod IDE 2.2.91, Build 8, Stable.
-- Klencod Build Engine 0.9.52, Build 62, Beta.
+Products
 
-## Preview
-Open `index.html` in a browser. For the JSON-driven release details to load reliably, serve the folder through a static web server or GitHub Pages rather than opening it as a `file://` URL. Fallback links and release labels are embedded in the HTML.
+The website currently features the following products:
 
-## Update releases
-Edit `data/releases.json` when publishing a new version. Update the version, build, channel, repository, release page, APK direct-download URL, APK filename and displayed size. No layout or CSS changes are needed.
+- Klencod IDE — An integrated development environment for Android development.
+- Klencod Build Engine — The build engine used within the Klencod ecosystem.
 
+Additional products, tools, and projects may be introduced as the Klencod ecosystem grows.
 
-Build-process showcase artwork is provided as responsive SVG assets in `assets/images/build-process-log.svg` and `assets/images/build-process-log-mobile.svg`.
+Website Features
 
+- Official product pages and download links.
+- Direct APK download access.
+- Links to official product repositories.
+- Release information, including version numbers, build numbers, and release channels.
+- Official privacy policy and terms of use.
+- Multilingual support.
+- Responsive layout for desktop and mobile devices.
 
-## Legal pages
-- `privacy.html` — Klencod Privacy Policy
-- `terms.html` — Klencod Terms of Use
+Supported Languages
 
-Both pages are linked from the main navigation and site footer.
+The website supports the following languages:
 
-The legal pages support English, Arabic, Spanish, Portuguese, Simplified Chinese, Hindi, French, and German. Translated legal content is maintained in `assets/js/legal-i18n.js`.
+- English
+- Arabic
+- Spanish
+- Portuguese
+- Simplified Chinese
+- Hindi
+- French
+- German
+
+Releases and Downloads
+
+The website provides access to available product releases and their official download sources.
+
+Release information is maintained separately from the website's visual layout, allowing release details and download links to be updated without redesigning the pages.
+
+Always use the official website or the linked official repositories to obtain Klencod products.
+
+Legal Information
+
+The website provides the following official documents:
+
+- Privacy Policy — Explains how relevant data, permissions, integrations, and services are handled.
+- Terms of Use — Describes the conditions and responsibilities associated with using Klencod products.
+
+Both documents are available in all supported website languages.
+
+Technology
+
+The website is built using standard web technologies:
+
+- HTML
+- CSS
+- JavaScript
+- JSON
+- SVG
+
+It is designed as a responsive static website and can be hosted using GitHub Pages or another compatible static web hosting service.
+
+Repository Structure
+
+The repository contains the website's pages, stylesheets, scripts, images, release information, and legal documents.
+
+Key files and directories include:
+
+- "index.html" — Main website page.
+- "changelog.html" — Release history and changes.
+- "privacy.html" — Privacy Policy.
+- "terms.html" — Terms of Use.
+- "assets/" — Stylesheets, JavaScript, images, and other website resources.
+- "data/releases.json" — Product release information.
+
+Updates
+
+The website is maintained separately from the Klencod product repositories.
+
+This allows the website, product information, release listings, and official resources to evolve independently as new products and projects are introduced.
+
+Official Links
+
+- Organization: https://github.com/Klencod
+- Klencod IDE: https://github.com/Klencod/Klencod-IDE
+- Klencod Build Engine: https://github.com/Klencod/Klencod-Build-Engine
+
+---
+
+Klencod
+Official website and central hub for the Klencod ecosystem.
