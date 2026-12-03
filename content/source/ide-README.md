@@ -71,7 +71,7 @@ Download
 
 Get the latest version of Klencod IDE from the official GitHub Releases page:
 
-"Download Klencod IDE" (https://github.com/Klencod-IDE/Klencod-IDE/releases/latest)
+"Download Klencod IDE" (https://github.com/Klencod/Klencod-IDE/releases/latest)
 
 Download the APK, install it on your Android device, and start developing.
 
@@ -96,7 +96,7 @@ Klencod IDE is actively developed, with ongoing improvements to the code editor,
 
 Releases and Updates
 
-Visit the "Releases" (https://github.com/Klencod-IDE/Klencod-IDE/releases) section to explore available versions, download APK files, and read release notes.
+Visit the "Releases" (https://github.com/Klencod/Klencod-IDE/releases) section to explore available versions, download APK files, and read release notes.
 
 ---
 
